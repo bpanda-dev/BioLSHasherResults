@@ -1,0 +1,3465 @@
+===== Log start: 2026-08-10 10:19:33 =====
+Command: /home/dynamics/bikram/HashingProject/BioLSHasher/build/BioLSHasher --test=LSHApproxNearestNeighbour --ncpu=245 SubseqHash-64
+Working dir: /home/dynamics/bikram/HashingProject/BioLSHasher/build
+======================================================
+--- Testing SubseqHash-64 :"64-bit Subsequence hash | Edit similarity" ---
+
+Using the configuration file in project root. To load from a custom file, use --configfile=<path_to_config> 
+
+Parameter sweep: 9 configuration(s) for hash 'SubseqHash-64'
+
+===== Parameter set 1 of 9 =====
+[[[ Approximate Nearest Neighbour Test ]]]
+
+:4.1: k,d
+:4.2: Subsequence Length 'k',Parameter 'd'
+:4.3: 20,11
+Approximate Nearest Neighbour Test: Sequence Length = 50, Query Count = 100, Database Size = 65000,
+  ground-truth capture floor = 0.6000 (searched + cached), evaluation threshold r = 0.7500 (scored)
+[dataset-cache] Loading frozen dataset from '../results/dataset_cache' ...
+[dataset-cache] Loaded 100 queries, 64770 database sequences, 100 valid queries.
+Ground truth: captured 10658 pair(s) at floor 0.6000; retained 9667 at r = 0.7500. Valid queries: 100 of 100.
+Using 15 explicitly configured (b,r) pair(s): (1,1) (1,2) (1,3) (1,5) (1,8) (1,12) (1,16) (2,1) (2,5) (2,8) (2,12) (3,1) (3,5) (3,8) (3,12)
+
+==================================================================
+Running experiment for b=1, r=1 over 1 runs
+==================================================================
+  Index build time: 243.28 ms
+  Index size: 0.95 MB
+
+--- LSH Index Statistics ---
+Tables (L): 1, Hashes per Table (K): 1
+Table 0: 6110 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=1, r=1 (over 1 runs) ---
+Average Recall:    0.2508
+Average Precision: 0.3255
+Average FPR:       0.0024
+Min Query Time:   0.5590 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   0.95 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=1, r=2 over 1 runs
+==================================================================
+  Index build time: 457.19 ms
+  Index size: 1.88 MB
+
+--- LSH Index Statistics ---
+Tables (L): 2, Hashes per Table (K): 1
+Table 0: 5568 distinct buckets, 64770 total items
+Table 1: 6213 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=1, r=2 (over 1 runs) ---
+Average Recall:    0.4035
+Average Precision: 0.2494
+Average FPR:       0.0041
+Min Query Time:   1.0821 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   1.88 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=1, r=3 over 1 runs
+==================================================================
+  Index build time: 677.96 ms
+  Index size: 2.77 MB
+
+--- LSH Index Statistics ---
+Tables (L): 3, Hashes per Table (K): 1
+Table 0: 4981 distinct buckets, 64770 total items
+Table 1: 5620 distinct buckets, 64770 total items
+Table 2: 5391 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=1, r=3 (over 1 runs) ---
+Average Recall:    0.5449
+Average Precision: 0.1479
+Average FPR:       0.0077
+Min Query Time:   1.6336 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   2.77 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=1, r=5 over 1 runs
+==================================================================
+  Index build time: 1116.11 ms
+  Index size: 4.64 MB
+
+--- LSH Index Statistics ---
+Tables (L): 5, Hashes per Table (K): 1
+Table 0: 4864 distinct buckets, 64770 total items
+Table 1: 6246 distinct buckets, 64770 total items
+Table 2: 5228 distinct buckets, 64770 total items
+Table 3: 6139 distinct buckets, 64770 total items
+Table 4: 4886 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=1, r=5 (over 1 runs) ---
+Average Recall:    0.6637
+Average Precision: 0.1201
+Average FPR:       0.0121
+Min Query Time:   2.7817 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   4.64 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=1, r=8 over 1 runs
+==================================================================
+  Index build time: 1775.33 ms
+  Index size: 7.48 MB
+
+--- LSH Index Statistics ---
+Tables (L): 8, Hashes per Table (K): 1
+Table 0: 6329 distinct buckets, 64770 total items
+Table 1: 6823 distinct buckets, 64770 total items
+Table 2: 5249 distinct buckets, 64770 total items
+Table 3: 5144 distinct buckets, 64770 total items
+Table 4: 5813 distinct buckets, 64770 total items
+Table 5: 5783 distinct buckets, 64770 total items
+Table 6: 5616 distinct buckets, 64770 total items
+Table 7: 4800 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=1, r=8 (over 1 runs) ---
+Average Recall:    0.7923
+Average Precision: 0.0837
+Average FPR:       0.0202
+Min Query Time:   4.4312 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   7.48 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=1, r=12 over 1 runs
+==================================================================
+  Index build time: 2652.47 ms
+  Index size: 11.24 MB
+
+--- LSH Index Statistics ---
+Tables (L): 12, Hashes per Table (K): 1
+Table 0: 5652 distinct buckets, 64770 total items
+Table 1: 5181 distinct buckets, 64770 total items
+Table 2: 5352 distinct buckets, 64770 total items
+Table 3: 5319 distinct buckets, 64770 total items
+Table 4: 5029 distinct buckets, 64770 total items
+Table 5: 5761 distinct buckets, 64770 total items
+Table 6: 5676 distinct buckets, 64770 total items
+Table 7: 6120 distinct buckets, 64770 total items
+Table 8: 6628 distinct buckets, 64770 total items
+Table 9: 6504 distinct buckets, 64770 total items
+Table 10: 4698 distinct buckets, 64770 total items
+Table 11: 7171 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=1, r=12 (over 1 runs) ---
+Average Recall:    0.8731
+Average Precision: 0.0609
+Average FPR:       0.0291
+Min Query Time:   6.6460 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   11.24 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=1, r=16 over 1 runs
+==================================================================
+  Index build time: 3530.52 ms
+  Index size: 15.02 MB
+
+--- LSH Index Statistics ---
+Tables (L): 16, Hashes per Table (K): 1
+Table 0: 4965 distinct buckets, 64770 total items
+Table 1: 5098 distinct buckets, 64770 total items
+Table 2: 5602 distinct buckets, 64770 total items
+Table 3: 6490 distinct buckets, 64770 total items
+Table 4: 6212 distinct buckets, 64770 total items
+Table 5: 6509 distinct buckets, 64770 total items
+Table 6: 5832 distinct buckets, 64770 total items
+Table 7: 6175 distinct buckets, 64770 total items
+Table 8: 6229 distinct buckets, 64770 total items
+Table 9: 6193 distinct buckets, 64770 total items
+Table 10: 6062 distinct buckets, 64770 total items
+Table 11: 5927 distinct buckets, 64770 total items
+Table 12: 5870 distinct buckets, 64770 total items
+Table 13: 5208 distinct buckets, 64770 total items
+Table 14: 6023 distinct buckets, 64770 total items
+Table 15: 4960 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=1, r=16 (over 1 runs) ---
+Average Recall:    0.9174
+Average Precision: 0.0448
+Average FPR:       0.0388
+Min Query Time:   8.8769 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   15.02 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=2, r=1 over 1 runs
+==================================================================
+  Index build time: 474.31 ms
+  Index size: 2.34 MB
+
+--- LSH Index Statistics ---
+Tables (L): 1, Hashes per Table (K): 2
+Table 0: 51906 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=2, r=1 (over 1 runs) ---
+Average Recall:    0.1124
+Average Precision: 0.9579
+Average FPR:       0.0000
+Min Query Time:   1.1106 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   2.34 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=2, r=5 over 1 runs
+==================================================================
+  Index build time: 2269.12 ms
+  Index size: 11.82 MB
+
+--- LSH Index Statistics ---
+Tables (L): 5, Hashes per Table (K): 2
+Table 0: 51323 distinct buckets, 64770 total items
+Table 1: 53347 distinct buckets, 64770 total items
+Table 2: 51268 distinct buckets, 64770 total items
+Table 3: 53725 distinct buckets, 64770 total items
+Table 4: 52941 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=2, r=5 (over 1 runs) ---
+Average Recall:    0.3134
+Average Precision: 0.8933
+Average FPR:       0.0001
+Min Query Time:   5.5521 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   11.82 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=2, r=8 over 1 runs
+==================================================================
+  Index build time: 3602.11 ms
+  Index size: 18.98 MB
+
+--- LSH Index Statistics ---
+Tables (L): 8, Hashes per Table (K): 2
+Table 0: 54428 distinct buckets, 64770 total items
+Table 1: 51886 distinct buckets, 64770 total items
+Table 2: 53294 distinct buckets, 64770 total items
+Table 3: 52377 distinct buckets, 64770 total items
+Table 4: 52605 distinct buckets, 64770 total items
+Table 5: 51922 distinct buckets, 64770 total items
+Table 6: 53312 distinct buckets, 64770 total items
+Table 7: 52626 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=2, r=8 (over 1 runs) ---
+Average Recall:    0.3898
+Average Precision: 0.8810
+Average FPR:       0.0001
+Min Query Time:   8.8587 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   18.98 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=2, r=12 over 1 runs
+==================================================================
+  Index build time: 5375.14 ms
+  Index size: 28.30 MB
+
+--- LSH Index Statistics ---
+Tables (L): 12, Hashes per Table (K): 2
+Table 0: 50318 distinct buckets, 64770 total items
+Table 1: 51346 distinct buckets, 64770 total items
+Table 2: 52776 distinct buckets, 64770 total items
+Table 3: 54071 distinct buckets, 64770 total items
+Table 4: 51194 distinct buckets, 64770 total items
+Table 5: 53639 distinct buckets, 64770 total items
+Table 6: 51432 distinct buckets, 64770 total items
+Table 7: 53010 distinct buckets, 64770 total items
+Table 8: 52040 distinct buckets, 64770 total items
+Table 9: 51805 distinct buckets, 64770 total items
+Table 10: 54014 distinct buckets, 64770 total items
+Table 11: 52591 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=2, r=12 (over 1 runs) ---
+Average Recall:    0.4864
+Average Precision: 0.8339
+Average FPR:       0.0002
+Min Query Time:   13.3282 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   28.30 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=3, r=1 over 1 runs
+==================================================================
+  Index build time: 699.01 ms
+  Index size: 2.70 MB
+
+--- LSH Index Statistics ---
+Tables (L): 1, Hashes per Table (K): 3
+Table 0: 63663 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=3, r=1 (over 1 runs) ---
+Average Recall:    0.0607
+Average Precision: 1.0000
+Average FPR:       0.0000
+Min Query Time:   1.6381 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   2.70 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=3, r=5 over 1 runs
+==================================================================
+  Index build time: 3391.58 ms
+  Index size: 13.50 MB
+
+--- LSH Index Statistics ---
+Tables (L): 5, Hashes per Table (K): 3
+Table 0: 63488 distinct buckets, 64770 total items
+Table 1: 63669 distinct buckets, 64770 total items
+Table 2: 63274 distinct buckets, 64770 total items
+Table 3: 63803 distinct buckets, 64770 total items
+Table 4: 63558 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=3, r=5 (over 1 runs) ---
+Average Recall:    0.1718
+Average Precision: 0.9975
+Average FPR:       0.0000
+Min Query Time:   8.3037 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   13.50 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=3, r=8 over 1 runs
+==================================================================
+  Index build time: 5404.33 ms
+  Index size: 21.60 MB
+
+--- LSH Index Statistics ---
+Tables (L): 8, Hashes per Table (K): 3
+Table 0: 63438 distinct buckets, 64770 total items
+Table 1: 63601 distinct buckets, 64770 total items
+Table 2: 63730 distinct buckets, 64770 total items
+Table 3: 63418 distinct buckets, 64770 total items
+Table 4: 63466 distinct buckets, 64770 total items
+Table 5: 63711 distinct buckets, 64770 total items
+Table 6: 63585 distinct buckets, 64770 total items
+Table 7: 63570 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=3, r=8 (over 1 runs) ---
+Average Recall:    0.2204
+Average Precision: 0.9970
+Average FPR:       0.0000
+Min Query Time:   13.3344 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   21.60 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=3, r=12 over 1 runs
+==================================================================
+  Index build time: 8092.49 ms
+  Index size: 32.42 MB
+
+--- LSH Index Statistics ---
+Tables (L): 12, Hashes per Table (K): 3
+Table 0: 63657 distinct buckets, 64770 total items
+Table 1: 63522 distinct buckets, 64770 total items
+Table 2: 63635 distinct buckets, 64770 total items
+Table 3: 63756 distinct buckets, 64770 total items
+Table 4: 63697 distinct buckets, 64770 total items
+Table 5: 63683 distinct buckets, 64770 total items
+Table 6: 63769 distinct buckets, 64770 total items
+Table 7: 63657 distinct buckets, 64770 total items
+Table 8: 63503 distinct buckets, 64770 total items
+Table 9: 63503 distinct buckets, 64770 total items
+Table 10: 63369 distinct buckets, 64770 total items
+Table 11: 63633 distinct buckets, 64770 total items
+----------------------------
+
+--- Testing SubseqHash-64 :"64-bit Subsequence hash | Edit similarity" ---
+
+--- Average Metrics for b=3, r=12 (over 1 runs) ---
+Average Recall:    0.2620
+Average Precision: 0.9973
+Average FPR:       0.0000
+Min Query Time:   19.9339 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   32.42 MB
+-----------------------------------------------------
+
+===== Parameter set 2 of 9 =====
+[[[ Approximate Nearest Neighbour Test ]]]
+
+:4.1: k,d
+:4.2: Subsequence Length 'k',Parameter 'd'
+:4.3: 22,11
+Approximate Nearest Neighbour Test: Sequence Length = 50, Query Count = 100, Database Size = 65000,
+  ground-truth capture floor = 0.6000 (searched + cached), evaluation threshold r = 0.7500 (scored)
+[dataset-cache] Loading frozen dataset from '../results/dataset_cache' ...
+[dataset-cache] Loaded 100 queries, 64770 database sequences, 100 valid queries.
+Ground truth: captured 10658 pair(s) at floor 0.6000; retained 9667 at r = 0.7500. Valid queries: 100 of 100.
+Using 15 explicitly configured (b,r) pair(s): (1,1) (1,2) (1,3) (1,5) (1,8) (1,12) (1,16) (2,1) (2,5) (2,8) (2,12) (3,1) (3,5) (3,8) (3,12)
+
+==================================================================
+Running experiment for b=1, r=1 over 1 runs
+==================================================================
+  Index build time: 255.08 ms
+  Index size: 1.27 MB
+
+--- LSH Index Statistics ---
+Tables (L): 1, Hashes per Table (K): 1
+Table 0: 16619 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=1, r=1 (over 1 runs) ---
+Average Recall:    0.2066
+Average Precision: 0.6404
+Average FPR:       0.0004
+Min Query Time:   0.5728 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   1.27 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=1, r=2 over 1 runs
+==================================================================
+  Index build time: 491.85 ms
+  Index size: 2.50 MB
+
+--- LSH Index Statistics ---
+Tables (L): 2, Hashes per Table (K): 1
+Table 0: 16000 distinct buckets, 64770 total items
+Table 1: 16209 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=1, r=2 (over 1 runs) ---
+Average Recall:    0.3276
+Average Precision: 0.5823
+Average FPR:       0.0006
+Min Query Time:   1.1820 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   2.50 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=1, r=3 over 1 runs
+==================================================================
+  Index build time: 726.00 ms
+  Index size: 3.76 MB
+
+--- LSH Index Statistics ---
+Tables (L): 3, Hashes per Table (K): 1
+Table 0: 15443 distinct buckets, 64770 total items
+Table 1: 16298 distinct buckets, 64770 total items
+Table 2: 16718 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=1, r=3 (over 1 runs) ---
+Average Recall:    0.4120
+Average Precision: 0.4808
+Average FPR:       0.0010
+Min Query Time:   1.7564 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   3.76 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=1, r=5 over 1 runs
+==================================================================
+  Index build time: 1196.74 ms
+  Index size: 6.27 MB
+
+--- LSH Index Statistics ---
+Tables (L): 5, Hashes per Table (K): 1
+Table 0: 15003 distinct buckets, 64770 total items
+Table 1: 17012 distinct buckets, 64770 total items
+Table 2: 14874 distinct buckets, 64770 total items
+Table 3: 18306 distinct buckets, 64770 total items
+Table 4: 15728 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=1, r=5 (over 1 runs) ---
+Average Recall:    0.5502
+Average Precision: 0.3967
+Average FPR:       0.0017
+Min Query Time:   2.9704 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   6.27 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=1, r=8 over 1 runs
+==================================================================
+  Index build time: 1902.98 ms
+  Index size: 10.18 MB
+
+--- LSH Index Statistics ---
+Tables (L): 8, Hashes per Table (K): 1
+Table 0: 17831 distinct buckets, 64770 total items
+Table 1: 19308 distinct buckets, 64770 total items
+Table 2: 15833 distinct buckets, 64770 total items
+Table 3: 15802 distinct buckets, 64770 total items
+Table 4: 16185 distinct buckets, 64770 total items
+Table 5: 17175 distinct buckets, 64770 total items
+Table 6: 15177 distinct buckets, 64770 total items
+Table 7: 16722 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=1, r=8 (over 1 runs) ---
+Average Recall:    0.6776
+Average Precision: 0.3150
+Average FPR:       0.0030
+Min Query Time:   4.7549 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   10.18 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=1, r=12 over 1 runs
+==================================================================
+  Index build time: 2836.43 ms
+  Index size: 15.14 MB
+
+--- LSH Index Statistics ---
+Tables (L): 12, Hashes per Table (K): 1
+Table 0: 16182 distinct buckets, 64770 total items
+Table 1: 15376 distinct buckets, 64770 total items
+Table 2: 15488 distinct buckets, 64770 total items
+Table 3: 16391 distinct buckets, 64770 total items
+Table 4: 15857 distinct buckets, 64770 total items
+Table 5: 17494 distinct buckets, 64770 total items
+Table 6: 15424 distinct buckets, 64770 total items
+Table 7: 17628 distinct buckets, 64770 total items
+Table 8: 16768 distinct buckets, 64770 total items
+Table 9: 17578 distinct buckets, 64770 total items
+Table 10: 14427 distinct buckets, 64770 total items
+Table 11: 18351 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=1, r=12 (over 1 runs) ---
+Average Recall:    0.7732
+Average Precision: 0.2652
+Average FPR:       0.0043
+Min Query Time:   7.1214 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   15.14 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=1, r=16 over 1 runs
+==================================================================
+  Index build time: 3775.51 ms
+  Index size: 20.29 MB
+
+--- LSH Index Statistics ---
+Tables (L): 16, Hashes per Table (K): 1
+Table 0: 14707 distinct buckets, 64770 total items
+Table 1: 15122 distinct buckets, 64770 total items
+Table 2: 15894 distinct buckets, 64770 total items
+Table 3: 18327 distinct buckets, 64770 total items
+Table 4: 17225 distinct buckets, 64770 total items
+Table 5: 18557 distinct buckets, 64770 total items
+Table 6: 17355 distinct buckets, 64770 total items
+Table 7: 17077 distinct buckets, 64770 total items
+Table 8: 17450 distinct buckets, 64770 total items
+Table 9: 16744 distinct buckets, 64770 total items
+Table 10: 17618 distinct buckets, 64770 total items
+Table 11: 16844 distinct buckets, 64770 total items
+Table 12: 15887 distinct buckets, 64770 total items
+Table 13: 15732 distinct buckets, 64770 total items
+Table 14: 16082 distinct buckets, 64770 total items
+Table 15: 15593 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=1, r=16 (over 1 runs) ---
+Average Recall:    0.8353
+Average Precision: 0.2206
+Average FPR:       0.0057
+Min Query Time:   9.4861 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   20.29 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=2, r=1 over 1 runs
+==================================================================
+  Index build time: 506.66 ms
+  Index size: 2.68 MB
+
+--- LSH Index Statistics ---
+Tables (L): 1, Hashes per Table (K): 2
+Table 0: 62883 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=2, r=1 (over 1 runs) ---
+Average Recall:    0.0752
+Average Precision: 0.9995
+Average FPR:       0.0000
+Min Query Time:   1.1658 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   2.68 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=2, r=5 over 1 runs
+==================================================================
+  Index build time: 2414.35 ms
+  Index size: 13.38 MB
+
+--- LSH Index Statistics ---
+Tables (L): 5, Hashes per Table (K): 2
+Table 0: 62688 distinct buckets, 64770 total items
+Table 1: 62820 distinct buckets, 64770 total items
+Table 2: 62398 distinct buckets, 64770 total items
+Table 3: 63019 distinct buckets, 64770 total items
+Table 4: 62831 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=2, r=5 (over 1 runs) ---
+Average Recall:    0.2202
+Average Precision: 0.9949
+Average FPR:       0.0000
+Min Query Time:   5.9419 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   13.38 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=2, r=8 over 1 runs
+==================================================================
+  Index build time: 3845.08 ms
+  Index size: 21.40 MB
+
+--- LSH Index Statistics ---
+Tables (L): 8, Hashes per Table (K): 2
+Table 0: 62924 distinct buckets, 64770 total items
+Table 1: 62677 distinct buckets, 64770 total items
+Table 2: 62936 distinct buckets, 64770 total items
+Table 3: 62688 distinct buckets, 64770 total items
+Table 4: 62809 distinct buckets, 64770 total items
+Table 5: 62778 distinct buckets, 64770 total items
+Table 6: 62522 distinct buckets, 64770 total items
+Table 7: 62589 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=2, r=8 (over 1 runs) ---
+Average Recall:    0.2854
+Average Precision: 0.9928
+Average FPR:       0.0000
+Min Query Time:   9.4941 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   21.40 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=2, r=12 over 1 runs
+==================================================================
+  Index build time: 5724.17 ms
+  Index size: 32.12 MB
+
+--- LSH Index Statistics ---
+Tables (L): 12, Hashes per Table (K): 2
+Table 0: 62437 distinct buckets, 64770 total items
+Table 1: 62707 distinct buckets, 64770 total items
+Table 2: 62954 distinct buckets, 64770 total items
+Table 3: 62897 distinct buckets, 64770 total items
+Table 4: 62656 distinct buckets, 64770 total items
+Table 5: 62855 distinct buckets, 64770 total items
+Table 6: 62719 distinct buckets, 64770 total items
+Table 7: 62757 distinct buckets, 64770 total items
+Table 8: 62720 distinct buckets, 64770 total items
+Table 9: 62820 distinct buckets, 64770 total items
+Table 10: 62975 distinct buckets, 64770 total items
+Table 11: 62776 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=2, r=12 (over 1 runs) ---
+Average Recall:    0.3488
+Average Precision: 0.9916
+Average FPR:       0.0000
+Min Query Time:   14.2294 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   32.12 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=3, r=1 over 1 runs
+==================================================================
+  Index build time: 762.50 ms
+  Index size: 2.72 MB
+
+--- LSH Index Statistics ---
+Tables (L): 1, Hashes per Table (K): 3
+Table 0: 64330 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=3, r=1 (over 1 runs) ---
+Average Recall:    0.0389
+Average Precision: 1.0000
+Average FPR:       0.0000
+Min Query Time:   1.7568 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   2.72 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=3, r=5 over 1 runs
+==================================================================
+  Index build time: 3603.74 ms
+  Index size: 13.61 MB
+
+--- LSH Index Statistics ---
+Tables (L): 5, Hashes per Table (K): 3
+Table 0: 64307 distinct buckets, 64770 total items
+Table 1: 64256 distinct buckets, 64770 total items
+Table 2: 64215 distinct buckets, 64770 total items
+Table 3: 64290 distinct buckets, 64770 total items
+Table 4: 64254 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=3, r=5 (over 1 runs) ---
+Average Recall:    0.1135
+Average Precision: 1.0000
+Average FPR:       0.0000
+Min Query Time:   8.8726 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   13.61 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=3, r=8 over 1 runs
+==================================================================
+  Index build time: 5737.71 ms
+  Index size: 21.77 MB
+
+--- LSH Index Statistics ---
+Tables (L): 8, Hashes per Table (K): 3
+Table 0: 64271 distinct buckets, 64770 total items
+Table 1: 64204 distinct buckets, 64770 total items
+Table 2: 64302 distinct buckets, 64770 total items
+Table 3: 64209 distinct buckets, 64770 total items
+Table 4: 64258 distinct buckets, 64770 total items
+Table 5: 64261 distinct buckets, 64770 total items
+Table 6: 64236 distinct buckets, 64770 total items
+Table 7: 64233 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=3, r=8 (over 1 runs) ---
+Average Recall:    0.1493
+Average Precision: 1.0000
+Average FPR:       0.0000
+Min Query Time:   14.2511 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   21.77 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=3, r=12 over 1 runs
+==================================================================
+  Index build time: 8602.48 ms
+  Index size: 32.66 MB
+
+--- LSH Index Statistics ---
+Tables (L): 12, Hashes per Table (K): 3
+Table 0: 64272 distinct buckets, 64770 total items
+Table 1: 64247 distinct buckets, 64770 total items
+Table 2: 64262 distinct buckets, 64770 total items
+Table 3: 64261 distinct buckets, 64770 total items
+Table 4: 64319 distinct buckets, 64770 total items
+Table 5: 64280 distinct buckets, 64770 total items
+Table 6: 64269 distinct buckets, 64770 total items
+Table 7: 64292 distinct buckets, 64770 total items
+Table 8: 64222 distinct buckets, 64770 total items
+Table 9: 64191 distinct buckets, 64770 total items
+Table 10: 64264 distinct buckets, 64770 total items
+Table 11: 64275 distinct buckets, 64770 total items
+----------------------------
+
+--- Testing SubseqHash-64 :"64-bit Subsequence hash | Edit similarity" ---
+
+--- Average Metrics for b=3, r=12 (over 1 runs) ---
+Average Recall:    0.1745
+Average Precision: 1.0000
+Average FPR:       0.0000
+Min Query Time:   21.3798 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   32.66 MB
+-----------------------------------------------------
+
+===== Parameter set 3 of 9 =====
+[[[ Approximate Nearest Neighbour Test ]]]
+
+:4.1: k,d
+:4.2: Subsequence Length 'k',Parameter 'd'
+:4.3: 24,11
+Approximate Nearest Neighbour Test: Sequence Length = 50, Query Count = 100, Database Size = 65000,
+  ground-truth capture floor = 0.6000 (searched + cached), evaluation threshold r = 0.7500 (scored)
+[dataset-cache] Loading frozen dataset from '../results/dataset_cache' ...
+[dataset-cache] Loaded 100 queries, 64770 database sequences, 100 valid queries.
+Ground truth: captured 10658 pair(s) at floor 0.6000; retained 9667 at r = 0.7500. Valid queries: 100 of 100.
+Using 15 explicitly configured (b,r) pair(s): (1,1) (1,2) (1,3) (1,5) (1,8) (1,12) (1,16) (2,1) (2,5) (2,8) (2,12) (3,1) (3,5) (3,8) (3,12)
+
+==================================================================
+Running experiment for b=1, r=1 over 1 runs
+==================================================================
+  Index build time: 274.83 ms
+  Index size: 1.88 MB
+
+--- LSH Index Statistics ---
+Tables (L): 1, Hashes per Table (K): 1
+Table 0: 36783 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=1, r=1 (over 1 runs) ---
+Average Recall:    0.1583
+Average Precision: 0.8736
+Average FPR:       0.0001
+Min Query Time:   0.6077 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   1.88 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=1, r=2 over 1 runs
+==================================================================
+  Index build time: 530.56 ms
+  Index size: 3.87 MB
+
+--- LSH Index Statistics ---
+Tables (L): 2, Hashes per Table (K): 1
+Table 0: 38140 distinct buckets, 64770 total items
+Table 1: 38785 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=1, r=2 (over 1 runs) ---
+Average Recall:    0.2727
+Average Precision: 0.8841
+Average FPR:       0.0001
+Min Query Time:   1.2525 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   3.87 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=1, r=3 over 1 runs
+==================================================================
+  Index build time: 774.53 ms
+  Index size: 5.68 MB
+
+--- LSH Index Statistics ---
+Tables (L): 3, Hashes per Table (K): 1
+Table 0: 36651 distinct buckets, 64770 total items
+Table 1: 37277 distinct buckets, 64770 total items
+Table 2: 37264 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=1, r=3 (over 1 runs) ---
+Average Recall:    0.3392
+Average Precision: 0.8274
+Average FPR:       0.0001
+Min Query Time:   1.8550 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   5.68 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=1, r=5 over 1 runs
+==================================================================
+  Index build time: 1273.41 ms
+  Index size: 9.57 MB
+
+--- LSH Index Statistics ---
+Tables (L): 5, Hashes per Table (K): 1
+Table 0: 37335 distinct buckets, 64770 total items
+Table 1: 38826 distinct buckets, 64770 total items
+Table 2: 36722 distinct buckets, 64770 total items
+Table 3: 40276 distinct buckets, 64770 total items
+Table 4: 35813 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=1, r=5 (over 1 runs) ---
+Average Recall:    0.4474
+Average Precision: 0.7796
+Average FPR:       0.0002
+Min Query Time:   3.1439 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   9.57 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=1, r=8 over 1 runs
+==================================================================
+  Index build time: 2017.64 ms
+  Index size: 15.27 MB
+
+--- LSH Index Statistics ---
+Tables (L): 8, Hashes per Table (K): 1
+Table 0: 38494 distinct buckets, 64770 total items
+Table 1: 39670 distinct buckets, 64770 total items
+Table 2: 37132 distinct buckets, 64770 total items
+Table 3: 37212 distinct buckets, 64770 total items
+Table 4: 37171 distinct buckets, 64770 total items
+Table 5: 37619 distinct buckets, 64770 total items
+Table 6: 36282 distinct buckets, 64770 total items
+Table 7: 37363 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=1, r=8 (over 1 runs) ---
+Average Recall:    0.5697
+Average Precision: 0.7589
+Average FPR:       0.0003
+Min Query Time:   5.0131 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   15.27 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=1, r=12 over 1 runs
+==================================================================
+  Index build time: 3001.39 ms
+  Index size: 23.04 MB
+
+--- LSH Index Statistics ---
+Tables (L): 12, Hashes per Table (K): 1
+Table 0: 37991 distinct buckets, 64770 total items
+Table 1: 37321 distinct buckets, 64770 total items
+Table 2: 36243 distinct buckets, 64770 total items
+Table 3: 36923 distinct buckets, 64770 total items
+Table 4: 37509 distinct buckets, 64770 total items
+Table 5: 38297 distinct buckets, 64770 total items
+Table 6: 37020 distinct buckets, 64770 total items
+Table 7: 38612 distinct buckets, 64770 total items
+Table 8: 38451 distinct buckets, 64770 total items
+Table 9: 39283 distinct buckets, 64770 total items
+Table 10: 36462 distinct buckets, 64770 total items
+Table 11: 41626 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=1, r=12 (over 1 runs) ---
+Average Recall:    0.6531
+Average Precision: 0.7005
+Average FPR:       0.0005
+Min Query Time:   7.5100 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   23.04 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=1, r=16 over 1 runs
+==================================================================
+  Index build time: 3991.78 ms
+  Index size: 30.57 MB
+
+--- LSH Index Statistics ---
+Tables (L): 16, Hashes per Table (K): 1
+Table 0: 34866 distinct buckets, 64770 total items
+Table 1: 36135 distinct buckets, 64770 total items
+Table 2: 35623 distinct buckets, 64770 total items
+Table 3: 38729 distinct buckets, 64770 total items
+Table 4: 38138 distinct buckets, 64770 total items
+Table 5: 38800 distinct buckets, 64770 total items
+Table 6: 39915 distinct buckets, 64770 total items
+Table 7: 37540 distinct buckets, 64770 total items
+Table 8: 38542 distinct buckets, 64770 total items
+Table 9: 38039 distinct buckets, 64770 total items
+Table 10: 37520 distinct buckets, 64770 total items
+Table 11: 37900 distinct buckets, 64770 total items
+Table 12: 37936 distinct buckets, 64770 total items
+Table 13: 38103 distinct buckets, 64770 total items
+Table 14: 38504 distinct buckets, 64770 total items
+Table 15: 36747 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=1, r=16 (over 1 runs) ---
+Average Recall:    0.7328
+Average Precision: 0.6614
+Average FPR:       0.0006
+Min Query Time:   10.0250 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   30.57 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=2, r=1 over 1 runs
+==================================================================
+  Index build time: 529.08 ms
+  Index size: 2.71 MB
+
+--- LSH Index Statistics ---
+Tables (L): 1, Hashes per Table (K): 2
+Table 0: 63959 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=2, r=1 (over 1 runs) ---
+Average Recall:    0.0550
+Average Precision: 1.0000
+Average FPR:       0.0000
+Min Query Time:   1.2606 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   2.71 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=2, r=5 over 1 runs
+==================================================================
+  Index build time: 2556.30 ms
+  Index size: 13.56 MB
+
+--- LSH Index Statistics ---
+Tables (L): 5, Hashes per Table (K): 2
+Table 0: 63931 distinct buckets, 64770 total items
+Table 1: 63921 distinct buckets, 64770 total items
+Table 2: 63814 distinct buckets, 64770 total items
+Table 3: 63958 distinct buckets, 64770 total items
+Table 4: 64049 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=2, r=5 (over 1 runs) ---
+Average Recall:    0.1627
+Average Precision: 0.9995
+Average FPR:       0.0000
+Min Query Time:   6.2622 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   13.56 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=2, r=8 over 1 runs
+==================================================================
+  Index build time: 4043.16 ms
+  Index size: 21.70 MB
+
+--- LSH Index Statistics ---
+Tables (L): 8, Hashes per Table (K): 2
+Table 0: 63984 distinct buckets, 64770 total items
+Table 1: 63918 distinct buckets, 64770 total items
+Table 2: 63967 distinct buckets, 64770 total items
+Table 3: 63973 distinct buckets, 64770 total items
+Table 4: 63985 distinct buckets, 64770 total items
+Table 5: 63950 distinct buckets, 64770 total items
+Table 6: 63922 distinct buckets, 64770 total items
+Table 7: 63927 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=2, r=8 (over 1 runs) ---
+Average Recall:    0.2053
+Average Precision: 0.9996
+Average FPR:       0.0000
+Min Query Time:   10.0175 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   21.70 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=2, r=12 over 1 runs
+==================================================================
+  Index build time: 6023.23 ms
+  Index size: 32.56 MB
+
+--- LSH Index Statistics ---
+Tables (L): 12, Hashes per Table (K): 2
+Table 0: 63908 distinct buckets, 64770 total items
+Table 1: 64005 distinct buckets, 64770 total items
+Table 2: 63911 distinct buckets, 64770 total items
+Table 3: 63967 distinct buckets, 64770 total items
+Table 4: 63933 distinct buckets, 64770 total items
+Table 5: 63939 distinct buckets, 64770 total items
+Table 6: 64033 distinct buckets, 64770 total items
+Table 7: 63993 distinct buckets, 64770 total items
+Table 8: 63961 distinct buckets, 64770 total items
+Table 9: 64098 distinct buckets, 64770 total items
+Table 10: 64018 distinct buckets, 64770 total items
+Table 11: 63986 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=2, r=12 (over 1 runs) ---
+Average Recall:    0.2466
+Average Precision: 0.9996
+Average FPR:       0.0000
+Min Query Time:   14.9918 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   32.56 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=3, r=1 over 1 runs
+==================================================================
+  Index build time: 781.65 ms
+  Index size: 2.73 MB
+
+--- LSH Index Statistics ---
+Tables (L): 1, Hashes per Table (K): 3
+Table 0: 64495 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=3, r=1 (over 1 runs) ---
+Average Recall:    0.0305
+Average Precision: 1.0000
+Average FPR:       0.0000
+Min Query Time:   1.8588 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   2.73 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=3, r=5 over 1 runs
+==================================================================
+  Index build time: 3792.92 ms
+  Index size: 13.64 MB
+
+--- LSH Index Statistics ---
+Tables (L): 5, Hashes per Table (K): 3
+Table 0: 64440 distinct buckets, 64770 total items
+Table 1: 64497 distinct buckets, 64770 total items
+Table 2: 64443 distinct buckets, 64770 total items
+Table 3: 64480 distinct buckets, 64770 total items
+Table 4: 64416 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=3, r=5 (over 1 runs) ---
+Average Recall:    0.0825
+Average Precision: 1.0000
+Average FPR:       0.0000
+Min Query Time:   9.3796 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   13.64 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=3, r=8 over 1 runs
+==================================================================
+  Index build time: 6054.93 ms
+  Index size: 21.82 MB
+
+--- LSH Index Statistics ---
+Tables (L): 8, Hashes per Table (K): 3
+Table 0: 64446 distinct buckets, 64770 total items
+Table 1: 64452 distinct buckets, 64770 total items
+Table 2: 64449 distinct buckets, 64770 total items
+Table 3: 64441 distinct buckets, 64770 total items
+Table 4: 64457 distinct buckets, 64770 total items
+Table 5: 64485 distinct buckets, 64770 total items
+Table 6: 64460 distinct buckets, 64770 total items
+Table 7: 64449 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=3, r=8 (over 1 runs) ---
+Average Recall:    0.1065
+Average Precision: 1.0000
+Average FPR:       0.0000
+Min Query Time:   14.9895 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   21.82 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=3, r=12 over 1 runs
+==================================================================
+  Index build time: 9037.05 ms
+  Index size: 32.73 MB
+
+--- LSH Index Statistics ---
+Tables (L): 12, Hashes per Table (K): 3
+Table 0: 64479 distinct buckets, 64770 total items
+Table 1: 64447 distinct buckets, 64770 total items
+Table 2: 64438 distinct buckets, 64770 total items
+Table 3: 64495 distinct buckets, 64770 total items
+Table 4: 64451 distinct buckets, 64770 total items
+Table 5: 64485 distinct buckets, 64770 total items
+Table 6: 64454 distinct buckets, 64770 total items
+Table 7: 64482 distinct buckets, 64770 total items
+Table 8: 64484 distinct buckets, 64770 total items
+Table 9: 64433 distinct buckets, 64770 total items
+Table 10: 64446 distinct buckets, 64770 total items
+Table 11: 64451 distinct buckets, 64770 total items
+----------------------------
+
+--- Testing SubseqHash-64 :"64-bit Subsequence hash | Edit similarity" ---
+
+--- Average Metrics for b=3, r=12 (over 1 runs) ---
+Average Recall:    0.1220
+Average Precision: 1.0000
+Average FPR:       0.0000
+Min Query Time:   22.5126 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   32.73 MB
+-----------------------------------------------------
+
+===== Parameter set 4 of 9 =====
+[[[ Approximate Nearest Neighbour Test ]]]
+
+:4.1: k,d
+:4.2: Subsequence Length 'k',Parameter 'd'
+:4.3: 26,11
+Approximate Nearest Neighbour Test: Sequence Length = 50, Query Count = 100, Database Size = 65000,
+  ground-truth capture floor = 0.6000 (searched + cached), evaluation threshold r = 0.7500 (scored)
+[dataset-cache] Loading frozen dataset from '../results/dataset_cache' ...
+[dataset-cache] Loaded 100 queries, 64770 database sequences, 100 valid queries.
+Ground truth: captured 10658 pair(s) at floor 0.6000; retained 9667 at r = 0.7500. Valid queries: 100 of 100.
+Using 15 explicitly configured (b,r) pair(s): (1,1) (1,2) (1,3) (1,5) (1,8) (1,12) (1,16) (2,1) (2,5) (2,8) (2,12) (3,1) (3,5) (3,8) (3,12)
+
+==================================================================
+Running experiment for b=1, r=1 over 1 runs
+==================================================================
+  Index build time: 289.62 ms
+  Index size: 2.51 MB
+
+--- LSH Index Statistics ---
+Tables (L): 1, Hashes per Table (K): 1
+Table 0: 57220 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=1, r=1 (over 1 runs) ---
+Average Recall:    0.1189
+Average Precision: 0.9871
+Average FPR:       0.0000
+Min Query Time:   0.6372 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   2.51 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=1, r=2 over 1 runs
+==================================================================
+  Index build time: 560.49 ms
+  Index size: 5.04 MB
+
+--- LSH Index Statistics ---
+Tables (L): 2, Hashes per Table (K): 1
+Table 0: 57342 distinct buckets, 64770 total items
+Table 1: 57818 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=1, r=2 (over 1 runs) ---
+Average Recall:    0.2098
+Average Precision: 0.9832
+Average FPR:       0.0000
+Min Query Time:   1.3106 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   5.04 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=1, r=3 over 1 runs
+==================================================================
+  Index build time: 810.61 ms
+  Index size: 7.52 MB
+
+--- LSH Index Statistics ---
+Tables (L): 3, Hashes per Table (K): 1
+Table 0: 56699 distinct buckets, 64770 total items
+Table 1: 57455 distinct buckets, 64770 total items
+Table 2: 57464 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=1, r=3 (over 1 runs) ---
+Average Recall:    0.2686
+Average Precision: 0.9761
+Average FPR:       0.0000
+Min Query Time:   1.9421 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   7.52 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=1, r=5 over 1 runs
+==================================================================
+  Index build time: 1330.42 ms
+  Index size: 12.57 MB
+
+--- LSH Index Statistics ---
+Tables (L): 5, Hashes per Table (K): 1
+Table 0: 57283 distinct buckets, 64770 total items
+Table 1: 58077 distinct buckets, 64770 total items
+Table 2: 56823 distinct buckets, 64770 total items
+Table 3: 57947 distinct buckets, 64770 total items
+Table 4: 57012 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=1, r=5 (over 1 runs) ---
+Average Recall:    0.3564
+Average Precision: 0.9705
+Average FPR:       0.0000
+Min Query Time:   3.2852 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   12.57 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=1, r=8 over 1 runs
+==================================================================
+  Index build time: 2111.61 ms
+  Index size: 20.09 MB
+
+--- LSH Index Statistics ---
+Tables (L): 8, Hashes per Table (K): 1
+Table 0: 57612 distinct buckets, 64770 total items
+Table 1: 58288 distinct buckets, 64770 total items
+Table 2: 57388 distinct buckets, 64770 total items
+Table 3: 57025 distinct buckets, 64770 total items
+Table 4: 57157 distinct buckets, 64770 total items
+Table 5: 57512 distinct buckets, 64770 total items
+Table 6: 57181 distinct buckets, 64770 total items
+Table 7: 56922 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=1, r=8 (over 1 runs) ---
+Average Recall:    0.4577
+Average Precision: 0.9629
+Average FPR:       0.0000
+Min Query Time:   5.2528 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   20.09 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=1, r=12 over 1 runs
+==================================================================
+  Index build time: 3136.74 ms
+  Index size: 30.14 MB
+
+--- LSH Index Statistics ---
+Tables (L): 12, Hashes per Table (K): 1
+Table 0: 57352 distinct buckets, 64770 total items
+Table 1: 57025 distinct buckets, 64770 total items
+Table 2: 56828 distinct buckets, 64770 total items
+Table 3: 57176 distinct buckets, 64770 total items
+Table 4: 57762 distinct buckets, 64770 total items
+Table 5: 57854 distinct buckets, 64770 total items
+Table 6: 56952 distinct buckets, 64770 total items
+Table 7: 57378 distinct buckets, 64770 total items
+Table 8: 57588 distinct buckets, 64770 total items
+Table 9: 57309 distinct buckets, 64770 total items
+Table 10: 56827 distinct buckets, 64770 total items
+Table 11: 58337 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=1, r=12 (over 1 runs) ---
+Average Recall:    0.5487
+Average Precision: 0.9527
+Average FPR:       0.0000
+Min Query Time:   7.8286 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   30.14 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=1, r=16 over 1 runs
+==================================================================
+  Index build time: 4169.08 ms
+  Index size: 40.19 MB
+
+--- LSH Index Statistics ---
+Tables (L): 16, Hashes per Table (K): 1
+Table 0: 56840 distinct buckets, 64770 total items
+Table 1: 56876 distinct buckets, 64770 total items
+Table 2: 57175 distinct buckets, 64770 total items
+Table 3: 57772 distinct buckets, 64770 total items
+Table 4: 57907 distinct buckets, 64770 total items
+Table 5: 57629 distinct buckets, 64770 total items
+Table 6: 57524 distinct buckets, 64770 total items
+Table 7: 57686 distinct buckets, 64770 total items
+Table 8: 57688 distinct buckets, 64770 total items
+Table 9: 57505 distinct buckets, 64770 total items
+Table 10: 57492 distinct buckets, 64770 total items
+Table 11: 57847 distinct buckets, 64770 total items
+Table 12: 56909 distinct buckets, 64770 total items
+Table 13: 57179 distinct buckets, 64770 total items
+Table 14: 57252 distinct buckets, 64770 total items
+Table 15: 57053 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=1, r=16 (over 1 runs) ---
+Average Recall:    0.6264
+Average Precision: 0.9457
+Average FPR:       0.0001
+Min Query Time:   10.5006 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   40.19 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=2, r=1 over 1 runs
+==================================================================
+  Index build time: 550.77 ms
+  Index size: 2.72 MB
+
+--- LSH Index Statistics ---
+Tables (L): 1, Hashes per Table (K): 2
+Table 0: 64257 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=2, r=1 (over 1 runs) ---
+Average Recall:    0.0446
+Average Precision: 1.0000
+Average FPR:       0.0000
+Min Query Time:   1.3070 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   2.72 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=2, r=5 over 1 runs
+==================================================================
+  Index build time: 2646.24 ms
+  Index size: 13.61 MB
+
+--- LSH Index Statistics ---
+Tables (L): 5, Hashes per Table (K): 2
+Table 0: 64256 distinct buckets, 64770 total items
+Table 1: 64216 distinct buckets, 64770 total items
+Table 2: 64242 distinct buckets, 64770 total items
+Table 3: 64266 distinct buckets, 64770 total items
+Table 4: 64289 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=2, r=5 (over 1 runs) ---
+Average Recall:    0.1182
+Average Precision: 1.0000
+Average FPR:       0.0000
+Min Query Time:   6.5597 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   13.61 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=2, r=8 over 1 runs
+==================================================================
+  Index build time: 4206.13 ms
+  Index size: 21.77 MB
+
+--- LSH Index Statistics ---
+Tables (L): 8, Hashes per Table (K): 2
+Table 0: 64277 distinct buckets, 64770 total items
+Table 1: 64217 distinct buckets, 64770 total items
+Table 2: 64196 distinct buckets, 64770 total items
+Table 3: 64274 distinct buckets, 64770 total items
+Table 4: 64254 distinct buckets, 64770 total items
+Table 5: 64281 distinct buckets, 64770 total items
+Table 6: 64166 distinct buckets, 64770 total items
+Table 7: 64237 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=2, r=8 (over 1 runs) ---
+Average Recall:    0.1601
+Average Precision: 1.0000
+Average FPR:       0.0000
+Min Query Time:   10.4716 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   21.77 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=2, r=12 over 1 runs
+==================================================================
+  Index build time: 6273.97 ms
+  Index size: 32.65 MB
+
+--- LSH Index Statistics ---
+Tables (L): 12, Hashes per Table (K): 2
+Table 0: 64249 distinct buckets, 64770 total items
+Table 1: 64201 distinct buckets, 64770 total items
+Table 2: 64237 distinct buckets, 64770 total items
+Table 3: 64239 distinct buckets, 64770 total items
+Table 4: 64197 distinct buckets, 64770 total items
+Table 5: 64228 distinct buckets, 64770 total items
+Table 6: 64295 distinct buckets, 64770 total items
+Table 7: 64304 distinct buckets, 64770 total items
+Table 8: 64247 distinct buckets, 64770 total items
+Table 9: 64284 distinct buckets, 64770 total items
+Table 10: 64258 distinct buckets, 64770 total items
+Table 11: 64201 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=2, r=12 (over 1 runs) ---
+Average Recall:    0.1850
+Average Precision: 1.0000
+Average FPR:       0.0000
+Min Query Time:   15.6902 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   32.65 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=3, r=1 over 1 runs
+==================================================================
+  Index build time: 810.59 ms
+  Index size: 2.73 MB
+
+--- LSH Index Statistics ---
+Tables (L): 1, Hashes per Table (K): 3
+Table 0: 64575 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=3, r=1 (over 1 runs) ---
+Average Recall:    0.0271
+Average Precision: 1.0000
+Average FPR:       0.0000
+Min Query Time:   1.9431 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   2.73 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=3, r=5 over 1 runs
+==================================================================
+  Index build time: 3956.53 ms
+  Index size: 13.65 MB
+
+--- LSH Index Statistics ---
+Tables (L): 5, Hashes per Table (K): 3
+Table 0: 64554 distinct buckets, 64770 total items
+Table 1: 64576 distinct buckets, 64770 total items
+Table 2: 64565 distinct buckets, 64770 total items
+Table 3: 64556 distinct buckets, 64770 total items
+Table 4: 64568 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=3, r=5 (over 1 runs) ---
+Average Recall:    0.0633
+Average Precision: 1.0000
+Average FPR:       0.0000
+Min Query Time:   9.7801 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   13.65 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=3, r=8 over 1 runs
+==================================================================
+  Index build time: 6294.52 ms
+  Index size: 21.85 MB
+
+--- LSH Index Statistics ---
+Tables (L): 8, Hashes per Table (K): 3
+Table 0: 64556 distinct buckets, 64770 total items
+Table 1: 64546 distinct buckets, 64770 total items
+Table 2: 64557 distinct buckets, 64770 total items
+Table 3: 64557 distinct buckets, 64770 total items
+Table 4: 64587 distinct buckets, 64770 total items
+Table 5: 64550 distinct buckets, 64770 total items
+Table 6: 64547 distinct buckets, 64770 total items
+Table 7: 64558 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=3, r=8 (over 1 runs) ---
+Average Recall:    0.0796
+Average Precision: 1.0000
+Average FPR:       0.0000
+Min Query Time:   15.6692 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   21.85 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=3, r=12 over 1 runs
+==================================================================
+  Index build time: 9408.49 ms
+  Index size: 32.77 MB
+
+--- LSH Index Statistics ---
+Tables (L): 12, Hashes per Table (K): 3
+Table 0: 64558 distinct buckets, 64770 total items
+Table 1: 64521 distinct buckets, 64770 total items
+Table 2: 64552 distinct buckets, 64770 total items
+Table 3: 64580 distinct buckets, 64770 total items
+Table 4: 64576 distinct buckets, 64770 total items
+Table 5: 64562 distinct buckets, 64770 total items
+Table 6: 64568 distinct buckets, 64770 total items
+Table 7: 64575 distinct buckets, 64770 total items
+Table 8: 64564 distinct buckets, 64770 total items
+Table 9: 64547 distinct buckets, 64770 total items
+Table 10: 64577 distinct buckets, 64770 total items
+Table 11: 64527 distinct buckets, 64770 total items
+----------------------------
+
+--- Testing SubseqHash-64 :"64-bit Subsequence hash | Edit similarity" ---
+
+--- Average Metrics for b=3, r=12 (over 1 runs) ---
+Average Recall:    0.0924
+Average Precision: 1.0000
+Average FPR:       0.0000
+Min Query Time:   23.5188 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   32.77 MB
+-----------------------------------------------------
+
+===== Parameter set 5 of 9 =====
+[[[ Approximate Nearest Neighbour Test ]]]
+
+:4.1: k,d
+:4.2: Subsequence Length 'k',Parameter 'd'
+:4.3: 28,11
+Approximate Nearest Neighbour Test: Sequence Length = 50, Query Count = 100, Database Size = 65000,
+  ground-truth capture floor = 0.6000 (searched + cached), evaluation threshold r = 0.7500 (scored)
+[dataset-cache] Loading frozen dataset from '../results/dataset_cache' ...
+[dataset-cache] Loaded 100 queries, 64770 database sequences, 100 valid queries.
+Ground truth: captured 10658 pair(s) at floor 0.6000; retained 9667 at r = 0.7500. Valid queries: 100 of 100.
+Using 15 explicitly configured (b,r) pair(s): (1,1) (1,2) (1,3) (1,5) (1,8) (1,12) (1,16) (2,1) (2,5) (2,8) (2,12) (3,1) (3,5) (3,8) (3,12)
+
+==================================================================
+Running experiment for b=1, r=1 over 1 runs
+==================================================================
+  Index build time: 299.18 ms
+  Index size: 2.68 MB
+
+--- LSH Index Statistics ---
+Tables (L): 1, Hashes per Table (K): 1
+Table 0: 62758 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=1, r=1 (over 1 runs) ---
+Average Recall:    0.0949
+Average Precision: 0.9982
+Average FPR:       0.0000
+Min Query Time:   0.6647 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   2.68 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=1, r=2 over 1 runs
+==================================================================
+  Index build time: 576.12 ms
+  Index size: 5.35 MB
+
+--- LSH Index Statistics ---
+Tables (L): 2, Hashes per Table (K): 1
+Table 0: 62643 distinct buckets, 64770 total items
+Table 1: 62687 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=1, r=2 (over 1 runs) ---
+Average Recall:    0.1650
+Average Precision: 0.9971
+Average FPR:       0.0000
+Min Query Time:   1.3337 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   5.35 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=1, r=3 over 1 runs
+==================================================================
+  Index build time: 831.38 ms
+  Index size: 8.01 MB
+
+--- LSH Index Statistics ---
+Tables (L): 3, Hashes per Table (K): 1
+Table 0: 62588 distinct buckets, 64770 total items
+Table 1: 62634 distinct buckets, 64770 total items
+Table 2: 62566 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=1, r=3 (over 1 runs) ---
+Average Recall:    0.2184
+Average Precision: 0.9987
+Average FPR:       0.0000
+Min Query Time:   2.0497 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   8.01 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=1, r=5 over 1 runs
+==================================================================
+  Index build time: 1378.39 ms
+  Index size: 13.36 MB
+
+--- LSH Index Statistics ---
+Tables (L): 5, Hashes per Table (K): 1
+Table 0: 62642 distinct buckets, 64770 total items
+Table 1: 62648 distinct buckets, 64770 total items
+Table 2: 62676 distinct buckets, 64770 total items
+Table 3: 62659 distinct buckets, 64770 total items
+Table 4: 62597 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=1, r=5 (over 1 runs) ---
+Average Recall:    0.2806
+Average Precision: 0.9967
+Average FPR:       0.0000
+Min Query Time:   3.3785 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   13.36 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=1, r=8 over 1 runs
+==================================================================
+  Index build time: 2179.12 ms
+  Index size: 21.37 MB
+
+--- LSH Index Statistics ---
+Tables (L): 8, Hashes per Table (K): 1
+Table 0: 62688 distinct buckets, 64770 total items
+Table 1: 62649 distinct buckets, 64770 total items
+Table 2: 62631 distinct buckets, 64770 total items
+Table 3: 62604 distinct buckets, 64770 total items
+Table 4: 62519 distinct buckets, 64770 total items
+Table 5: 62635 distinct buckets, 64770 total items
+Table 6: 62665 distinct buckets, 64770 total items
+Table 7: 62600 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=1, r=8 (over 1 runs) ---
+Average Recall:    0.3713
+Average Precision: 0.9978
+Average FPR:       0.0000
+Min Query Time:   5.4157 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   21.37 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=1, r=12 over 1 runs
+==================================================================
+  Index build time: 3238.56 ms
+  Index size: 32.06 MB
+
+--- LSH Index Statistics ---
+Tables (L): 12, Hashes per Table (K): 1
+Table 0: 62583 distinct buckets, 64770 total items
+Table 1: 62621 distinct buckets, 64770 total items
+Table 2: 62546 distinct buckets, 64770 total items
+Table 3: 62668 distinct buckets, 64770 total items
+Table 4: 62561 distinct buckets, 64770 total items
+Table 5: 62680 distinct buckets, 64770 total items
+Table 6: 62582 distinct buckets, 64770 total items
+Table 7: 62700 distinct buckets, 64770 total items
+Table 8: 62627 distinct buckets, 64770 total items
+Table 9: 62691 distinct buckets, 64770 total items
+Table 10: 62593 distinct buckets, 64770 total items
+Table 11: 62731 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=1, r=12 (over 1 runs) ---
+Average Recall:    0.4448
+Average Precision: 0.9960
+Average FPR:       0.0000
+Min Query Time:   8.1406 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   32.06 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=1, r=16 over 1 runs
+==================================================================
+  Index build time: 4302.22 ms
+  Index size: 42.75 MB
+
+--- LSH Index Statistics ---
+Tables (L): 16, Hashes per Table (K): 1
+Table 0: 62551 distinct buckets, 64770 total items
+Table 1: 62541 distinct buckets, 64770 total items
+Table 2: 62455 distinct buckets, 64770 total items
+Table 3: 62688 distinct buckets, 64770 total items
+Table 4: 62844 distinct buckets, 64770 total items
+Table 5: 62645 distinct buckets, 64770 total items
+Table 6: 62760 distinct buckets, 64770 total items
+Table 7: 62627 distinct buckets, 64770 total items
+Table 8: 62734 distinct buckets, 64770 total items
+Table 9: 62734 distinct buckets, 64770 total items
+Table 10: 62494 distinct buckets, 64770 total items
+Table 11: 62763 distinct buckets, 64770 total items
+Table 12: 62552 distinct buckets, 64770 total items
+Table 13: 62629 distinct buckets, 64770 total items
+Table 14: 62531 distinct buckets, 64770 total items
+Table 15: 62413 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=1, r=16 (over 1 runs) ---
+Average Recall:    0.5243
+Average Precision: 0.9939
+Average FPR:       0.0000
+Min Query Time:   10.8344 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   42.75 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=2, r=1 over 1 runs
+==================================================================
+  Index build time: 569.30 ms
+  Index size: 2.73 MB
+
+--- LSH Index Statistics ---
+Tables (L): 1, Hashes per Table (K): 2
+Table 0: 64446 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=2, r=1 (over 1 runs) ---
+Average Recall:    0.0333
+Average Precision: 1.0000
+Average FPR:       0.0000
+Min Query Time:   1.3393 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   2.73 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=2, r=5 over 1 runs
+==================================================================
+  Index build time: 2721.71 ms
+  Index size: 13.63 MB
+
+--- LSH Index Statistics ---
+Tables (L): 5, Hashes per Table (K): 2
+Table 0: 64404 distinct buckets, 64770 total items
+Table 1: 64446 distinct buckets, 64770 total items
+Table 2: 64407 distinct buckets, 64770 total items
+Table 3: 64465 distinct buckets, 64770 total items
+Table 4: 64412 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=2, r=5 (over 1 runs) ---
+Average Recall:    0.0887
+Average Precision: 1.0000
+Average FPR:       0.0000
+Min Query Time:   6.7472 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   13.63 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=2, r=8 over 1 runs
+==================================================================
+  Index build time: 4337.04 ms
+  Index size: 21.81 MB
+
+--- LSH Index Statistics ---
+Tables (L): 8, Hashes per Table (K): 2
+Table 0: 64465 distinct buckets, 64770 total items
+Table 1: 64427 distinct buckets, 64770 total items
+Table 2: 64419 distinct buckets, 64770 total items
+Table 3: 64438 distinct buckets, 64770 total items
+Table 4: 64442 distinct buckets, 64770 total items
+Table 5: 64418 distinct buckets, 64770 total items
+Table 6: 64410 distinct buckets, 64770 total items
+Table 7: 64403 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=2, r=8 (over 1 runs) ---
+Average Recall:    0.1146
+Average Precision: 1.0000
+Average FPR:       0.0000
+Min Query Time:   10.8056 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   21.81 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=2, r=12 over 1 runs
+==================================================================
+  Index build time: 6463.30 ms
+  Index size: 32.72 MB
+
+--- LSH Index Statistics ---
+Tables (L): 12, Hashes per Table (K): 2
+Table 0: 64424 distinct buckets, 64770 total items
+Table 1: 64390 distinct buckets, 64770 total items
+Table 2: 64400 distinct buckets, 64770 total items
+Table 3: 64424 distinct buckets, 64770 total items
+Table 4: 64425 distinct buckets, 64770 total items
+Table 5: 64453 distinct buckets, 64770 total items
+Table 6: 64432 distinct buckets, 64770 total items
+Table 7: 64418 distinct buckets, 64770 total items
+Table 8: 64433 distinct buckets, 64770 total items
+Table 9: 64446 distinct buckets, 64770 total items
+Table 10: 64417 distinct buckets, 64770 total items
+Table 11: 64385 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=2, r=12 (over 1 runs) ---
+Average Recall:    0.1453
+Average Precision: 1.0000
+Average FPR:       0.0000
+Min Query Time:   16.2430 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   32.72 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=3, r=1 over 1 runs
+==================================================================
+  Index build time: 836.78 ms
+  Index size: 2.73 MB
+
+--- LSH Index Statistics ---
+Tables (L): 1, Hashes per Table (K): 3
+Table 0: 64631 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=3, r=1 (over 1 runs) ---
+Average Recall:    0.0226
+Average Precision: 0.9900
+Average FPR:       0.0000
+Min Query Time:   2.0416 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   2.73 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=3, r=5 over 1 runs
+==================================================================
+  Index build time: 4061.92 ms
+  Index size: 13.67 MB
+
+--- LSH Index Statistics ---
+Tables (L): 5, Hashes per Table (K): 3
+Table 0: 64622 distinct buckets, 64770 total items
+Table 1: 64630 distinct buckets, 64770 total items
+Table 2: 64643 distinct buckets, 64770 total items
+Table 3: 64632 distinct buckets, 64770 total items
+Table 4: 64643 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=3, r=5 (over 1 runs) ---
+Average Recall:    0.0478
+Average Precision: 1.0000
+Average FPR:       0.0000
+Min Query Time:   10.1451 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   13.67 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=3, r=8 over 1 runs
+==================================================================
+  Index build time: 6486.25 ms
+  Index size: 21.86 MB
+
+--- LSH Index Statistics ---
+Tables (L): 8, Hashes per Table (K): 3
+Table 0: 64622 distinct buckets, 64770 total items
+Table 1: 64630 distinct buckets, 64770 total items
+Table 2: 64641 distinct buckets, 64770 total items
+Table 3: 64605 distinct buckets, 64770 total items
+Table 4: 64638 distinct buckets, 64770 total items
+Table 5: 64617 distinct buckets, 64770 total items
+Table 6: 64624 distinct buckets, 64770 total items
+Table 7: 64618 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=3, r=8 (over 1 runs) ---
+Average Recall:    0.0627
+Average Precision: 1.0000
+Average FPR:       0.0000
+Min Query Time:   16.2558 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   21.86 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=3, r=12 over 1 runs
+==================================================================
+  Index build time: 9695.04 ms
+  Index size: 32.79 MB
+
+--- LSH Index Statistics ---
+Tables (L): 12, Hashes per Table (K): 3
+Table 0: 64625 distinct buckets, 64770 total items
+Table 1: 64614 distinct buckets, 64770 total items
+Table 2: 64640 distinct buckets, 64770 total items
+Table 3: 64615 distinct buckets, 64770 total items
+Table 4: 64657 distinct buckets, 64770 total items
+Table 5: 64625 distinct buckets, 64770 total items
+Table 6: 64625 distinct buckets, 64770 total items
+Table 7: 64633 distinct buckets, 64770 total items
+Table 8: 64629 distinct buckets, 64770 total items
+Table 9: 64609 distinct buckets, 64770 total items
+Table 10: 64632 distinct buckets, 64770 total items
+Table 11: 64630 distinct buckets, 64770 total items
+----------------------------
+
+--- Testing SubseqHash-64 :"64-bit Subsequence hash | Edit similarity" ---
+
+--- Average Metrics for b=3, r=12 (over 1 runs) ---
+Average Recall:    0.0730
+Average Precision: 1.0000
+Average FPR:       0.0000
+Min Query Time:   24.3423 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   32.79 MB
+-----------------------------------------------------
+
+===== Parameter set 6 of 9 =====
+[[[ Approximate Nearest Neighbour Test ]]]
+
+:4.1: k,d
+:4.2: Subsequence Length 'k',Parameter 'd'
+:4.3: 30,11
+Approximate Nearest Neighbour Test: Sequence Length = 50, Query Count = 100, Database Size = 65000,
+  ground-truth capture floor = 0.6000 (searched + cached), evaluation threshold r = 0.7500 (scored)
+[dataset-cache] Loading frozen dataset from '../results/dataset_cache' ...
+[dataset-cache] Loaded 100 queries, 64770 database sequences, 100 valid queries.
+Ground truth: captured 10658 pair(s) at floor 0.6000; retained 9667 at r = 0.7500. Valid queries: 100 of 100.
+Using 15 explicitly configured (b,r) pair(s): (1,1) (1,2) (1,3) (1,5) (1,8) (1,12) (1,16) (2,1) (2,5) (2,8) (2,12) (3,1) (3,5) (3,8) (3,12)
+
+==================================================================
+Running experiment for b=1, r=1 over 1 runs
+==================================================================
+  Index build time: 305.19 ms
+  Index size: 2.70 MB
+
+--- LSH Index Statistics ---
+Tables (L): 1, Hashes per Table (K): 1
+Table 0: 63538 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=1, r=1 (over 1 runs) ---
+Average Recall:    0.0736
+Average Precision: 1.0000
+Average FPR:       0.0000
+Min Query Time:   0.6851 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   2.70 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=1, r=2 over 1 runs
+==================================================================
+  Index build time: 588.58 ms
+  Index size: 5.40 MB
+
+--- LSH Index Statistics ---
+Tables (L): 2, Hashes per Table (K): 1
+Table 0: 63528 distinct buckets, 64770 total items
+Table 1: 63609 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=1, r=2 (over 1 runs) ---
+Average Recall:    0.1216
+Average Precision: 1.0000
+Average FPR:       0.0000
+Min Query Time:   1.4008 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   5.40 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=1, r=3 over 1 runs
+==================================================================
+  Index build time: 854.74 ms
+  Index size: 8.10 MB
+
+--- LSH Index Statistics ---
+Tables (L): 3, Hashes per Table (K): 1
+Table 0: 63485 distinct buckets, 64770 total items
+Table 1: 63560 distinct buckets, 64770 total items
+Table 2: 63502 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=1, r=3 (over 1 runs) ---
+Average Recall:    0.1655
+Average Precision: 1.0000
+Average FPR:       0.0000
+Min Query Time:   2.1042 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   8.10 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=1, r=5 over 1 runs
+==================================================================
+  Index build time: 1408.78 ms
+  Index size: 13.49 MB
+
+--- LSH Index Statistics ---
+Tables (L): 5, Hashes per Table (K): 1
+Table 0: 63548 distinct buckets, 64770 total items
+Table 1: 63495 distinct buckets, 64770 total items
+Table 2: 63520 distinct buckets, 64770 total items
+Table 3: 63497 distinct buckets, 64770 total items
+Table 4: 63494 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=1, r=5 (over 1 runs) ---
+Average Recall:    0.2249
+Average Precision: 1.0000
+Average FPR:       0.0000
+Min Query Time:   3.4686 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   13.49 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=1, r=8 over 1 runs
+==================================================================
+  Index build time: 2230.16 ms
+  Index size: 21.59 MB
+
+--- LSH Index Statistics ---
+Tables (L): 8, Hashes per Table (K): 1
+Table 0: 63539 distinct buckets, 64770 total items
+Table 1: 63568 distinct buckets, 64770 total items
+Table 2: 63480 distinct buckets, 64770 total items
+Table 3: 63561 distinct buckets, 64770 total items
+Table 4: 63454 distinct buckets, 64770 total items
+Table 5: 63512 distinct buckets, 64770 total items
+Table 6: 63489 distinct buckets, 64770 total items
+Table 7: 63541 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=1, r=8 (over 1 runs) ---
+Average Recall:    0.2948
+Average Precision: 0.9997
+Average FPR:       0.0000
+Min Query Time:   5.5637 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   21.59 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=1, r=12 over 1 runs
+==================================================================
+  Index build time: 3308.86 ms
+  Index size: 32.38 MB
+
+--- LSH Index Statistics ---
+Tables (L): 12, Hashes per Table (K): 1
+Table 0: 63500 distinct buckets, 64770 total items
+Table 1: 63571 distinct buckets, 64770 total items
+Table 2: 63460 distinct buckets, 64770 total items
+Table 3: 63561 distinct buckets, 64770 total items
+Table 4: 63537 distinct buckets, 64770 total items
+Table 5: 63571 distinct buckets, 64770 total items
+Table 6: 63369 distinct buckets, 64770 total items
+Table 7: 63577 distinct buckets, 64770 total items
+Table 8: 63463 distinct buckets, 64770 total items
+Table 9: 63475 distinct buckets, 64770 total items
+Table 10: 63489 distinct buckets, 64770 total items
+Table 11: 63459 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=1, r=12 (over 1 runs) ---
+Average Recall:    0.3700
+Average Precision: 0.9991
+Average FPR:       0.0000
+Min Query Time:   8.3611 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   32.38 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=1, r=16 over 1 runs
+==================================================================
+  Index build time: 4397.19 ms
+  Index size: 43.18 MB
+
+--- LSH Index Statistics ---
+Tables (L): 16, Hashes per Table (K): 1
+Table 0: 63490 distinct buckets, 64770 total items
+Table 1: 63557 distinct buckets, 64770 total items
+Table 2: 63438 distinct buckets, 64770 total items
+Table 3: 63457 distinct buckets, 64770 total items
+Table 4: 63612 distinct buckets, 64770 total items
+Table 5: 63640 distinct buckets, 64770 total items
+Table 6: 63496 distinct buckets, 64770 total items
+Table 7: 63618 distinct buckets, 64770 total items
+Table 8: 63592 distinct buckets, 64770 total items
+Table 9: 63448 distinct buckets, 64770 total items
+Table 10: 63462 distinct buckets, 64770 total items
+Table 11: 63463 distinct buckets, 64770 total items
+Table 12: 63488 distinct buckets, 64770 total items
+Table 13: 63616 distinct buckets, 64770 total items
+Table 14: 63468 distinct buckets, 64770 total items
+Table 15: 63392 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=1, r=16 (over 1 runs) ---
+Average Recall:    0.4165
+Average Precision: 0.9998
+Average FPR:       0.0000
+Min Query Time:   11.1726 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   43.18 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=2, r=1 over 1 runs
+==================================================================
+  Index build time: 581.42 ms
+  Index size: 2.73 MB
+
+--- LSH Index Statistics ---
+Tables (L): 1, Hashes per Table (K): 2
+Table 0: 64541 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=2, r=1 (over 1 runs) ---
+Average Recall:    0.0289
+Average Precision: 0.9900
+Average FPR:       0.0000
+Min Query Time:   1.4068 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   2.73 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=2, r=5 over 1 runs
+==================================================================
+  Index build time: 2783.67 ms
+  Index size: 13.65 MB
+
+--- LSH Index Statistics ---
+Tables (L): 5, Hashes per Table (K): 2
+Table 0: 64514 distinct buckets, 64770 total items
+Table 1: 64554 distinct buckets, 64770 total items
+Table 2: 64538 distinct buckets, 64770 total items
+Table 3: 64554 distinct buckets, 64770 total items
+Table 4: 64523 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=2, r=5 (over 1 runs) ---
+Average Recall:    0.0707
+Average Precision: 1.0000
+Average FPR:       0.0000
+Min Query Time:   6.9394 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   13.65 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=2, r=8 over 1 runs
+==================================================================
+  Index build time: 4433.00 ms
+  Index size: 21.84 MB
+
+--- LSH Index Statistics ---
+Tables (L): 8, Hashes per Table (K): 2
+Table 0: 64554 distinct buckets, 64770 total items
+Table 1: 64546 distinct buckets, 64770 total items
+Table 2: 64541 distinct buckets, 64770 total items
+Table 3: 64518 distinct buckets, 64770 total items
+Table 4: 64523 distinct buckets, 64770 total items
+Table 5: 64506 distinct buckets, 64770 total items
+Table 6: 64519 distinct buckets, 64770 total items
+Table 7: 64527 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=2, r=8 (over 1 runs) ---
+Average Recall:    0.0907
+Average Precision: 1.0000
+Average FPR:       0.0000
+Min Query Time:   11.1512 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   21.84 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=2, r=12 over 1 runs
+==================================================================
+  Index build time: 6613.58 ms
+  Index size: 32.76 MB
+
+--- LSH Index Statistics ---
+Tables (L): 12, Hashes per Table (K): 2
+Table 0: 64554 distinct buckets, 64770 total items
+Table 1: 64528 distinct buckets, 64770 total items
+Table 2: 64558 distinct buckets, 64770 total items
+Table 3: 64510 distinct buckets, 64770 total items
+Table 4: 64494 distinct buckets, 64770 total items
+Table 5: 64536 distinct buckets, 64770 total items
+Table 6: 64550 distinct buckets, 64770 total items
+Table 7: 64547 distinct buckets, 64770 total items
+Table 8: 64530 distinct buckets, 64770 total items
+Table 9: 64554 distinct buckets, 64770 total items
+Table 10: 64533 distinct buckets, 64770 total items
+Table 11: 64552 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=2, r=12 (over 1 runs) ---
+Average Recall:    0.1095
+Average Precision: 1.0000
+Average FPR:       0.0000
+Min Query Time:   16.6743 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   32.76 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=3, r=1 over 1 runs
+==================================================================
+  Index build time: 856.63 ms
+  Index size: 2.73 MB
+
+--- LSH Index Statistics ---
+Tables (L): 1, Hashes per Table (K): 3
+Table 0: 64673 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=3, r=1 (over 1 runs) ---
+Average Recall:    0.0190
+Average Precision: 0.9800
+Average FPR:       0.0000
+Min Query Time:   2.1026 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   2.73 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=3, r=5 over 1 runs
+==================================================================
+  Index build time: 4152.51 ms
+  Index size: 13.67 MB
+
+--- LSH Index Statistics ---
+Tables (L): 5, Hashes per Table (K): 3
+Table 0: 64683 distinct buckets, 64770 total items
+Table 1: 64672 distinct buckets, 64770 total items
+Table 2: 64671 distinct buckets, 64770 total items
+Table 3: 64664 distinct buckets, 64770 total items
+Table 4: 64678 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=3, r=5 (over 1 runs) ---
+Average Recall:    0.0393
+Average Precision: 1.0000
+Average FPR:       0.0000
+Min Query Time:   10.4371 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   13.67 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=3, r=8 over 1 runs
+==================================================================
+  Index build time: 6639.47 ms
+  Index size: 21.87 MB
+
+--- LSH Index Statistics ---
+Tables (L): 8, Hashes per Table (K): 3
+Table 0: 64686 distinct buckets, 64770 total items
+Table 1: 64658 distinct buckets, 64770 total items
+Table 2: 64684 distinct buckets, 64770 total items
+Table 3: 64656 distinct buckets, 64770 total items
+Table 4: 64670 distinct buckets, 64770 total items
+Table 5: 64664 distinct buckets, 64770 total items
+Table 6: 64675 distinct buckets, 64770 total items
+Table 7: 64673 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=3, r=8 (over 1 runs) ---
+Average Recall:    0.0491
+Average Precision: 1.0000
+Average FPR:       0.0000
+Min Query Time:   16.6786 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   21.87 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=3, r=12 over 1 runs
+==================================================================
+  Index build time: 9902.91 ms
+  Index size: 32.81 MB
+
+--- LSH Index Statistics ---
+Tables (L): 12, Hashes per Table (K): 3
+Table 0: 64678 distinct buckets, 64770 total items
+Table 1: 64672 distinct buckets, 64770 total items
+Table 2: 64665 distinct buckets, 64770 total items
+Table 3: 64673 distinct buckets, 64770 total items
+Table 4: 64677 distinct buckets, 64770 total items
+Table 5: 64675 distinct buckets, 64770 total items
+Table 6: 64655 distinct buckets, 64770 total items
+Table 7: 64672 distinct buckets, 64770 total items
+Table 8: 64689 distinct buckets, 64770 total items
+Table 9: 64662 distinct buckets, 64770 total items
+Table 10: 64664 distinct buckets, 64770 total items
+Table 11: 64666 distinct buckets, 64770 total items
+----------------------------
+
+--- Testing SubseqHash-64 :"64-bit Subsequence hash | Edit similarity" ---
+
+--- Average Metrics for b=3, r=12 (over 1 runs) ---
+Average Recall:    0.0592
+Average Precision: 1.0000
+Average FPR:       0.0000
+Min Query Time:   25.0329 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   32.81 MB
+-----------------------------------------------------
+
+===== Parameter set 7 of 9 =====
+[[[ Approximate Nearest Neighbour Test ]]]
+
+:4.1: k,d
+:4.2: Subsequence Length 'k',Parameter 'd'
+:4.3: 32,11
+Approximate Nearest Neighbour Test: Sequence Length = 50, Query Count = 100, Database Size = 65000,
+  ground-truth capture floor = 0.6000 (searched + cached), evaluation threshold r = 0.7500 (scored)
+[dataset-cache] Loading frozen dataset from '../results/dataset_cache' ...
+[dataset-cache] Loaded 100 queries, 64770 database sequences, 100 valid queries.
+Ground truth: captured 10658 pair(s) at floor 0.6000; retained 9667 at r = 0.7500. Valid queries: 100 of 100.
+Using 15 explicitly configured (b,r) pair(s): (1,1) (1,2) (1,3) (1,5) (1,8) (1,12) (1,16) (2,1) (2,5) (2,8) (2,12) (3,1) (3,5) (3,8) (3,12)
+
+==================================================================
+Running experiment for b=1, r=1 over 1 runs
+==================================================================
+  Index build time: 309.34 ms
+  Index size: 2.71 MB
+
+--- LSH Index Statistics ---
+Tables (L): 1, Hashes per Table (K): 1
+Table 0: 63955 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=1, r=1 (over 1 runs) ---
+Average Recall:    0.0605
+Average Precision: 1.0000
+Average FPR:       0.0000
+Min Query Time:   0.6962 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   2.71 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=1, r=2 over 1 runs
+==================================================================
+  Index build time: 598.04 ms
+  Index size: 5.42 MB
+
+--- LSH Index Statistics ---
+Tables (L): 2, Hashes per Table (K): 1
+Table 0: 63932 distinct buckets, 64770 total items
+Table 1: 63909 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=1, r=2 (over 1 runs) ---
+Average Recall:    0.0971
+Average Precision: 1.0000
+Average FPR:       0.0000
+Min Query Time:   1.3972 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   5.42 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=1, r=3 over 1 runs
+==================================================================
+  Index build time: 864.24 ms
+  Index size: 8.13 MB
+
+--- LSH Index Statistics ---
+Tables (L): 3, Hashes per Table (K): 1
+Table 0: 63907 distinct buckets, 64770 total items
+Table 1: 63842 distinct buckets, 64770 total items
+Table 2: 63915 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=1, r=3 (over 1 runs) ---
+Average Recall:    0.1346
+Average Precision: 1.0000
+Average FPR:       0.0000
+Min Query Time:   2.1336 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   8.13 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=1, r=5 over 1 runs
+==================================================================
+  Index build time: 1424.99 ms
+  Index size: 13.55 MB
+
+--- LSH Index Statistics ---
+Tables (L): 5, Hashes per Table (K): 1
+Table 0: 63951 distinct buckets, 64770 total items
+Table 1: 63906 distinct buckets, 64770 total items
+Table 2: 63865 distinct buckets, 64770 total items
+Table 3: 63873 distinct buckets, 64770 total items
+Table 4: 63899 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=1, r=5 (over 1 runs) ---
+Average Recall:    0.1734
+Average Precision: 1.0000
+Average FPR:       0.0000
+Min Query Time:   3.5608 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   13.55 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=1, r=8 over 1 runs
+==================================================================
+  Index build time: 2256.51 ms
+  Index size: 21.68 MB
+
+--- LSH Index Statistics ---
+Tables (L): 8, Hashes per Table (K): 1
+Table 0: 63778 distinct buckets, 64770 total items
+Table 1: 63925 distinct buckets, 64770 total items
+Table 2: 63936 distinct buckets, 64770 total items
+Table 3: 63973 distinct buckets, 64770 total items
+Table 4: 63874 distinct buckets, 64770 total items
+Table 5: 63905 distinct buckets, 64770 total items
+Table 6: 63855 distinct buckets, 64770 total items
+Table 7: 63872 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=1, r=8 (over 1 runs) ---
+Average Recall:    0.2378
+Average Precision: 0.9997
+Average FPR:       0.0000
+Min Query Time:   5.6585 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   21.68 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=1, r=12 over 1 runs
+==================================================================
+  Index build time: 3354.70 ms
+  Index size: 32.52 MB
+
+--- LSH Index Statistics ---
+Tables (L): 12, Hashes per Table (K): 1
+Table 0: 63881 distinct buckets, 64770 total items
+Table 1: 63900 distinct buckets, 64770 total items
+Table 2: 63856 distinct buckets, 64770 total items
+Table 3: 63896 distinct buckets, 64770 total items
+Table 4: 63911 distinct buckets, 64770 total items
+Table 5: 63858 distinct buckets, 64770 total items
+Table 6: 63768 distinct buckets, 64770 total items
+Table 7: 63899 distinct buckets, 64770 total items
+Table 8: 63899 distinct buckets, 64770 total items
+Table 9: 63843 distinct buckets, 64770 total items
+Table 10: 63964 distinct buckets, 64770 total items
+Table 11: 63892 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=1, r=12 (over 1 runs) ---
+Average Recall:    0.2901
+Average Precision: 1.0000
+Average FPR:       0.0000
+Min Query Time:   8.5010 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   32.52 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=1, r=16 over 1 runs
+==================================================================
+  Index build time: 4459.08 ms
+  Index size: 43.37 MB
+
+--- LSH Index Statistics ---
+Tables (L): 16, Hashes per Table (K): 1
+Table 0: 63951 distinct buckets, 64770 total items
+Table 1: 63946 distinct buckets, 64770 total items
+Table 2: 63857 distinct buckets, 64770 total items
+Table 3: 63949 distinct buckets, 64770 total items
+Table 4: 63915 distinct buckets, 64770 total items
+Table 5: 63933 distinct buckets, 64770 total items
+Table 6: 63881 distinct buckets, 64770 total items
+Table 7: 63845 distinct buckets, 64770 total items
+Table 8: 63914 distinct buckets, 64770 total items
+Table 9: 63900 distinct buckets, 64770 total items
+Table 10: 63851 distinct buckets, 64770 total items
+Table 11: 63900 distinct buckets, 64770 total items
+Table 12: 63860 distinct buckets, 64770 total items
+Table 13: 63890 distinct buckets, 64770 total items
+Table 14: 63971 distinct buckets, 64770 total items
+Table 15: 63788 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=1, r=16 (over 1 runs) ---
+Average Recall:    0.3333
+Average Precision: 1.0000
+Average FPR:       0.0000
+Min Query Time:   11.3718 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   43.37 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=2, r=1 over 1 runs
+==================================================================
+  Index build time: 588.73 ms
+  Index size: 2.73 MB
+
+--- LSH Index Statistics ---
+Tables (L): 1, Hashes per Table (K): 2
+Table 0: 64610 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=2, r=1 (over 1 runs) ---
+Average Recall:    0.0239
+Average Precision: 0.9800
+Average FPR:       0.0000
+Min Query Time:   1.4337 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   2.73 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=2, r=5 over 1 runs
+==================================================================
+  Index build time: 2821.12 ms
+  Index size: 13.66 MB
+
+--- LSH Index Statistics ---
+Tables (L): 5, Hashes per Table (K): 2
+Table 0: 64618 distinct buckets, 64770 total items
+Table 1: 64594 distinct buckets, 64770 total items
+Table 2: 64620 distinct buckets, 64770 total items
+Table 3: 64620 distinct buckets, 64770 total items
+Table 4: 64613 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=2, r=5 (over 1 runs) ---
+Average Recall:    0.0539
+Average Precision: 1.0000
+Average FPR:       0.0000
+Min Query Time:   7.0969 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   13.66 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=2, r=8 over 1 runs
+==================================================================
+  Index build time: 4488.84 ms
+  Index size: 21.86 MB
+
+--- LSH Index Statistics ---
+Tables (L): 8, Hashes per Table (K): 2
+Table 0: 64610 distinct buckets, 64770 total items
+Table 1: 64599 distinct buckets, 64770 total items
+Table 2: 64603 distinct buckets, 64770 total items
+Table 3: 64597 distinct buckets, 64770 total items
+Table 4: 64608 distinct buckets, 64770 total items
+Table 5: 64601 distinct buckets, 64770 total items
+Table 6: 64624 distinct buckets, 64770 total items
+Table 7: 64617 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=2, r=8 (over 1 runs) ---
+Average Recall:    0.0716
+Average Precision: 1.0000
+Average FPR:       0.0000
+Min Query Time:   11.3400 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   21.86 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=2, r=12 over 1 runs
+==================================================================
+  Index build time: 6699.77 ms
+  Index size: 32.79 MB
+
+--- LSH Index Statistics ---
+Tables (L): 12, Hashes per Table (K): 2
+Table 0: 64599 distinct buckets, 64770 total items
+Table 1: 64591 distinct buckets, 64770 total items
+Table 2: 64606 distinct buckets, 64770 total items
+Table 3: 64622 distinct buckets, 64770 total items
+Table 4: 64622 distinct buckets, 64770 total items
+Table 5: 64593 distinct buckets, 64770 total items
+Table 6: 64591 distinct buckets, 64770 total items
+Table 7: 64597 distinct buckets, 64770 total items
+Table 8: 64604 distinct buckets, 64770 total items
+Table 9: 64603 distinct buckets, 64770 total items
+Table 10: 64592 distinct buckets, 64770 total items
+Table 11: 64618 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=2, r=12 (over 1 runs) ---
+Average Recall:    0.0882
+Average Precision: 1.0000
+Average FPR:       0.0000
+Min Query Time:   16.9731 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   32.79 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=3, r=1 over 1 runs
+==================================================================
+  Index build time: 867.46 ms
+  Index size: 2.74 MB
+
+--- LSH Index Statistics ---
+Tables (L): 1, Hashes per Table (K): 3
+Table 0: 64712 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=3, r=1 (over 1 runs) ---
+Average Recall:    0.0153
+Average Precision: 0.9700
+Average FPR:       0.0000
+Min Query Time:   2.1386 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   2.74 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=3, r=5 over 1 runs
+==================================================================
+  Index build time: 4205.84 ms
+  Index size: 13.68 MB
+
+--- LSH Index Statistics ---
+Tables (L): 5, Hashes per Table (K): 3
+Table 0: 64701 distinct buckets, 64770 total items
+Table 1: 64693 distinct buckets, 64770 total items
+Table 2: 64712 distinct buckets, 64770 total items
+Table 3: 64688 distinct buckets, 64770 total items
+Table 4: 64707 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=3, r=5 (over 1 runs) ---
+Average Recall:    0.0326
+Average Precision: 1.0000
+Average FPR:       0.0000
+Min Query Time:   10.5996 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   13.68 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=3, r=8 over 1 runs
+==================================================================
+  Index build time: 6718.01 ms
+  Index size: 21.88 MB
+
+--- LSH Index Statistics ---
+Tables (L): 8, Hashes per Table (K): 3
+Table 0: 64697 distinct buckets, 64770 total items
+Table 1: 64709 distinct buckets, 64770 total items
+Table 2: 64690 distinct buckets, 64770 total items
+Table 3: 64702 distinct buckets, 64770 total items
+Table 4: 64703 distinct buckets, 64770 total items
+Table 5: 64703 distinct buckets, 64770 total items
+Table 6: 64696 distinct buckets, 64770 total items
+Table 7: 64706 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=3, r=8 (over 1 runs) ---
+Average Recall:    0.0398
+Average Precision: 1.0000
+Average FPR:       0.0000
+Min Query Time:   16.9854 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   21.88 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=3, r=12 over 1 runs
+==================================================================
+  Index build time: 10033.75 ms
+  Index size: 32.82 MB
+
+--- LSH Index Statistics ---
+Tables (L): 12, Hashes per Table (K): 3
+Table 0: 64704 distinct buckets, 64770 total items
+Table 1: 64705 distinct buckets, 64770 total items
+Table 2: 64711 distinct buckets, 64770 total items
+Table 3: 64697 distinct buckets, 64770 total items
+Table 4: 64706 distinct buckets, 64770 total items
+Table 5: 64703 distinct buckets, 64770 total items
+Table 6: 64696 distinct buckets, 64770 total items
+Table 7: 64709 distinct buckets, 64770 total items
+Table 8: 64708 distinct buckets, 64770 total items
+Table 9: 64686 distinct buckets, 64770 total items
+Table 10: 64697 distinct buckets, 64770 total items
+Table 11: 64697 distinct buckets, 64770 total items
+----------------------------
+
+--- Testing SubseqHash-64 :"64-bit Subsequence hash | Edit similarity" ---
+
+--- Average Metrics for b=3, r=12 (over 1 runs) ---
+Average Recall:    0.0468
+Average Precision: 1.0000
+Average FPR:       0.0000
+Min Query Time:   25.5182 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   32.82 MB
+-----------------------------------------------------
+
+===== Parameter set 8 of 9 =====
+[[[ Approximate Nearest Neighbour Test ]]]
+
+:4.1: k,d
+:4.2: Subsequence Length 'k',Parameter 'd'
+:4.3: 35,11
+Approximate Nearest Neighbour Test: Sequence Length = 50, Query Count = 100, Database Size = 65000,
+  ground-truth capture floor = 0.6000 (searched + cached), evaluation threshold r = 0.7500 (scored)
+[dataset-cache] Loading frozen dataset from '../results/dataset_cache' ...
+[dataset-cache] Loaded 100 queries, 64770 database sequences, 100 valid queries.
+Ground truth: captured 10658 pair(s) at floor 0.6000; retained 9667 at r = 0.7500. Valid queries: 100 of 100.
+Using 15 explicitly configured (b,r) pair(s): (1,1) (1,2) (1,3) (1,5) (1,8) (1,12) (1,16) (2,1) (2,5) (2,8) (2,12) (3,1) (3,5) (3,8) (3,12)
+
+==================================================================
+Running experiment for b=1, r=1 over 1 runs
+==================================================================
+  Index build time: 311.92 ms
+  Index size: 2.72 MB
+
+--- LSH Index Statistics ---
+Tables (L): 1, Hashes per Table (K): 1
+Table 0: 64289 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=1, r=1 (over 1 runs) ---
+Average Recall:    0.0393
+Average Precision: 1.0000
+Average FPR:       0.0000
+Min Query Time:   0.7078 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   2.72 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=1, r=2 over 1 runs
+==================================================================
+  Index build time: 599.41 ms
+  Index size: 5.45 MB
+
+--- LSH Index Statistics ---
+Tables (L): 2, Hashes per Table (K): 1
+Table 0: 64284 distinct buckets, 64770 total items
+Table 1: 64343 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=1, r=2 (over 1 runs) ---
+Average Recall:    0.0664
+Average Precision: 1.0000
+Average FPR:       0.0000
+Min Query Time:   1.4429 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   5.45 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=1, r=3 over 1 runs
+==================================================================
+  Index build time: 865.22 ms
+  Index size: 8.16 MB
+
+--- LSH Index Statistics ---
+Tables (L): 3, Hashes per Table (K): 1
+Table 0: 64268 distinct buckets, 64770 total items
+Table 1: 64242 distinct buckets, 64770 total items
+Table 2: 64249 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=1, r=3 (over 1 runs) ---
+Average Recall:    0.0891
+Average Precision: 1.0000
+Average FPR:       0.0000
+Min Query Time:   2.1402 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   8.16 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=1, r=5 over 1 runs
+==================================================================
+  Index build time: 1433.36 ms
+  Index size: 13.60 MB
+
+--- LSH Index Statistics ---
+Tables (L): 5, Hashes per Table (K): 1
+Table 0: 64213 distinct buckets, 64770 total items
+Table 1: 64216 distinct buckets, 64770 total items
+Table 2: 64232 distinct buckets, 64770 total items
+Table 3: 64230 distinct buckets, 64770 total items
+Table 4: 64231 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=1, r=5 (over 1 runs) ---
+Average Recall:    0.1293
+Average Precision: 0.9992
+Average FPR:       0.0000
+Min Query Time:   3.5807 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   13.60 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=1, r=8 over 1 runs
+==================================================================
+  Index build time: 2271.32 ms
+  Index size: 21.77 MB
+
+--- LSH Index Statistics ---
+Tables (L): 8, Hashes per Table (K): 1
+Table 0: 64222 distinct buckets, 64770 total items
+Table 1: 64207 distinct buckets, 64770 total items
+Table 2: 64277 distinct buckets, 64770 total items
+Table 3: 64250 distinct buckets, 64770 total items
+Table 4: 64255 distinct buckets, 64770 total items
+Table 5: 64236 distinct buckets, 64770 total items
+Table 6: 64262 distinct buckets, 64770 total items
+Table 7: 64233 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=1, r=8 (over 1 runs) ---
+Average Recall:    0.1650
+Average Precision: 1.0000
+Average FPR:       0.0000
+Min Query Time:   5.7304 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   21.77 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=1, r=12 over 1 runs
+==================================================================
+  Index build time: 3371.38 ms
+  Index size: 32.65 MB
+
+--- LSH Index Statistics ---
+Tables (L): 12, Hashes per Table (K): 1
+Table 0: 64231 distinct buckets, 64770 total items
+Table 1: 64255 distinct buckets, 64770 total items
+Table 2: 64208 distinct buckets, 64770 total items
+Table 3: 64202 distinct buckets, 64770 total items
+Table 4: 64231 distinct buckets, 64770 total items
+Table 5: 64235 distinct buckets, 64770 total items
+Table 6: 64185 distinct buckets, 64770 total items
+Table 7: 64224 distinct buckets, 64770 total items
+Table 8: 64228 distinct buckets, 64770 total items
+Table 9: 64243 distinct buckets, 64770 total items
+Table 10: 64266 distinct buckets, 64770 total items
+Table 11: 64239 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=1, r=12 (over 1 runs) ---
+Average Recall:    0.2072
+Average Precision: 1.0000
+Average FPR:       0.0000
+Min Query Time:   8.6023 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   32.65 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=1, r=16 over 1 runs
+==================================================================
+  Index build time: 4479.95 ms
+  Index size: 43.54 MB
+
+--- LSH Index Statistics ---
+Tables (L): 16, Hashes per Table (K): 1
+Table 0: 64228 distinct buckets, 64770 total items
+Table 1: 64297 distinct buckets, 64770 total items
+Table 2: 64255 distinct buckets, 64770 total items
+Table 3: 64177 distinct buckets, 64770 total items
+Table 4: 64266 distinct buckets, 64770 total items
+Table 5: 64250 distinct buckets, 64770 total items
+Table 6: 64229 distinct buckets, 64770 total items
+Table 7: 64224 distinct buckets, 64770 total items
+Table 8: 64262 distinct buckets, 64770 total items
+Table 9: 64246 distinct buckets, 64770 total items
+Table 10: 64248 distinct buckets, 64770 total items
+Table 11: 64252 distinct buckets, 64770 total items
+Table 12: 64232 distinct buckets, 64770 total items
+Table 13: 64257 distinct buckets, 64770 total items
+Table 14: 64259 distinct buckets, 64770 total items
+Table 15: 64179 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=1, r=16 (over 1 runs) ---
+Average Recall:    0.2423
+Average Precision: 1.0000
+Average FPR:       0.0000
+Min Query Time:   11.4816 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   43.54 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=2, r=1 over 1 runs
+==================================================================
+  Index build time: 592.04 ms
+  Index size: 2.73 MB
+
+--- LSH Index Statistics ---
+Tables (L): 1, Hashes per Table (K): 2
+Table 0: 64680 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=2, r=1 (over 1 runs) ---
+Average Recall:    0.0177
+Average Precision: 0.9700
+Average FPR:       0.0000
+Min Query Time:   1.4478 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   2.73 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=2, r=5 over 1 runs
+==================================================================
+  Index build time: 2823.70 ms
+  Index size: 13.67 MB
+
+--- LSH Index Statistics ---
+Tables (L): 5, Hashes per Table (K): 2
+Table 0: 64678 distinct buckets, 64770 total items
+Table 1: 64676 distinct buckets, 64770 total items
+Table 2: 64671 distinct buckets, 64770 total items
+Table 3: 64680 distinct buckets, 64770 total items
+Table 4: 64664 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=2, r=5 (over 1 runs) ---
+Average Recall:    0.0419
+Average Precision: 1.0000
+Average FPR:       0.0000
+Min Query Time:   7.1807 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   13.67 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=2, r=8 over 1 runs
+==================================================================
+  Index build time: 4512.57 ms
+  Index size: 21.87 MB
+
+--- LSH Index Statistics ---
+Tables (L): 8, Hashes per Table (K): 2
+Table 0: 64667 distinct buckets, 64770 total items
+Table 1: 64645 distinct buckets, 64770 total items
+Table 2: 64682 distinct buckets, 64770 total items
+Table 3: 64659 distinct buckets, 64770 total items
+Table 4: 64669 distinct buckets, 64770 total items
+Table 5: 64664 distinct buckets, 64770 total items
+Table 6: 64670 distinct buckets, 64770 total items
+Table 7: 64689 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=2, r=8 (over 1 runs) ---
+Average Recall:    0.0528
+Average Precision: 1.0000
+Average FPR:       0.0000
+Min Query Time:   11.4652 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   21.87 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=2, r=12 over 1 runs
+==================================================================
+  Index build time: 6733.18 ms
+  Index size: 32.81 MB
+
+--- LSH Index Statistics ---
+Tables (L): 12, Hashes per Table (K): 2
+Table 0: 64680 distinct buckets, 64770 total items
+Table 1: 64676 distinct buckets, 64770 total items
+Table 2: 64685 distinct buckets, 64770 total items
+Table 3: 64678 distinct buckets, 64770 total items
+Table 4: 64649 distinct buckets, 64770 total items
+Table 5: 64649 distinct buckets, 64770 total items
+Table 6: 64674 distinct buckets, 64770 total items
+Table 7: 64668 distinct buckets, 64770 total items
+Table 8: 64662 distinct buckets, 64770 total items
+Table 9: 64680 distinct buckets, 64770 total items
+Table 10: 64667 distinct buckets, 64770 total items
+Table 11: 64660 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=2, r=12 (over 1 runs) ---
+Average Recall:    0.0633
+Average Precision: 1.0000
+Average FPR:       0.0000
+Min Query Time:   17.2122 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   32.81 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=3, r=1 over 1 runs
+==================================================================
+  Index build time: 872.48 ms
+  Index size: 2.74 MB
+
+--- LSH Index Statistics ---
+Tables (L): 1, Hashes per Table (K): 3
+Table 0: 64730 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=3, r=1 (over 1 runs) ---
+Average Recall:    0.0137
+Average Precision: 0.9800
+Average FPR:       0.0000
+Min Query Time:   2.1410 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   2.74 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=3, r=5 over 1 runs
+==================================================================
+  Index build time: 4222.41 ms
+  Index size: 13.68 MB
+
+--- LSH Index Statistics ---
+Tables (L): 5, Hashes per Table (K): 3
+Table 0: 64733 distinct buckets, 64770 total items
+Table 1: 64728 distinct buckets, 64770 total items
+Table 2: 64744 distinct buckets, 64770 total items
+Table 3: 64729 distinct buckets, 64770 total items
+Table 4: 64737 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=3, r=5 (over 1 runs) ---
+Average Recall:    0.0232
+Average Precision: 0.9900
+Average FPR:       0.0000
+Min Query Time:   10.7358 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   13.68 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=3, r=8 over 1 runs
+==================================================================
+  Index build time: 6740.74 ms
+  Index size: 21.89 MB
+
+--- LSH Index Statistics ---
+Tables (L): 8, Hashes per Table (K): 3
+Table 0: 64736 distinct buckets, 64770 total items
+Table 1: 64730 distinct buckets, 64770 total items
+Table 2: 64736 distinct buckets, 64770 total items
+Table 3: 64732 distinct buckets, 64770 total items
+Table 4: 64731 distinct buckets, 64770 total items
+Table 5: 64735 distinct buckets, 64770 total items
+Table 6: 64731 distinct buckets, 64770 total items
+Table 7: 64729 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=3, r=8 (over 1 runs) ---
+Average Recall:    0.0297
+Average Precision: 1.0000
+Average FPR:       0.0000
+Min Query Time:   17.2235 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   21.89 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=3, r=12 over 1 runs
+==================================================================
+  Index build time: 10075.00 ms
+  Index size: 32.83 MB
+
+--- LSH Index Statistics ---
+Tables (L): 12, Hashes per Table (K): 3
+Table 0: 64745 distinct buckets, 64770 total items
+Table 1: 64736 distinct buckets, 64770 total items
+Table 2: 64725 distinct buckets, 64770 total items
+Table 3: 64736 distinct buckets, 64770 total items
+Table 4: 64734 distinct buckets, 64770 total items
+Table 5: 64737 distinct buckets, 64770 total items
+Table 6: 64732 distinct buckets, 64770 total items
+Table 7: 64735 distinct buckets, 64770 total items
+Table 8: 64745 distinct buckets, 64770 total items
+Table 9: 64725 distinct buckets, 64770 total items
+Table 10: 64735 distinct buckets, 64770 total items
+Table 11: 64739 distinct buckets, 64770 total items
+----------------------------
+
+--- Testing SubseqHash-64 :"64-bit Subsequence hash | Edit similarity" ---
+
+--- Average Metrics for b=3, r=12 (over 1 runs) ---
+Average Recall:    0.0334
+Average Precision: 1.0000
+Average FPR:       0.0000
+Min Query Time:   25.7702 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   32.83 MB
+-----------------------------------------------------
+
+===== Parameter set 9 of 9 =====
+[[[ Approximate Nearest Neighbour Test ]]]
+
+:4.1: k,d
+:4.2: Subsequence Length 'k',Parameter 'd'
+:4.3: 37,11
+Approximate Nearest Neighbour Test: Sequence Length = 50, Query Count = 100, Database Size = 65000,
+  ground-truth capture floor = 0.6000 (searched + cached), evaluation threshold r = 0.7500 (scored)
+[dataset-cache] Loading frozen dataset from '../results/dataset_cache' ...
+[dataset-cache] Loaded 100 queries, 64770 database sequences, 100 valid queries.
+Ground truth: captured 10658 pair(s) at floor 0.6000; retained 9667 at r = 0.7500. Valid queries: 100 of 100.
+Using 15 explicitly configured (b,r) pair(s): (1,1) (1,2) (1,3) (1,5) (1,8) (1,12) (1,16) (2,1) (2,5) (2,8) (2,12) (3,1) (3,5) (3,8) (3,12)
+
+==================================================================
+Running experiment for b=1, r=1 over 1 runs
+==================================================================
+  Index build time: 310.68 ms
+  Index size: 2.73 MB
+
+--- LSH Index Statistics ---
+Tables (L): 1, Hashes per Table (K): 1
+Table 0: 64394 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=1, r=1 (over 1 runs) ---
+Average Recall:    0.0363
+Average Precision: 1.0000
+Average FPR:       0.0000
+Min Query Time:   0.7100 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   2.73 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=1, r=2 over 1 runs
+==================================================================
+  Index build time: 596.16 ms
+  Index size: 5.45 MB
+
+--- LSH Index Statistics ---
+Tables (L): 2, Hashes per Table (K): 1
+Table 0: 64417 distinct buckets, 64770 total items
+Table 1: 64449 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=1, r=2 (over 1 runs) ---
+Average Recall:    0.0559
+Average Precision: 1.0000
+Average FPR:       0.0000
+Min Query Time:   1.4467 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   5.45 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=1, r=3 over 1 runs
+==================================================================
+  Index build time: 865.10 ms
+  Index size: 8.18 MB
+
+--- LSH Index Statistics ---
+Tables (L): 3, Hashes per Table (K): 1
+Table 0: 64406 distinct buckets, 64770 total items
+Table 1: 64399 distinct buckets, 64770 total items
+Table 2: 64384 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=1, r=3 (over 1 runs) ---
+Average Recall:    0.0756
+Average Precision: 1.0000
+Average FPR:       0.0000
+Min Query Time:   2.1577 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   8.18 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=1, r=5 over 1 runs
+==================================================================
+  Index build time: 1422.34 ms
+  Index size: 13.63 MB
+
+--- LSH Index Statistics ---
+Tables (L): 5, Hashes per Table (K): 1
+Table 0: 64395 distinct buckets, 64770 total items
+Table 1: 64415 distinct buckets, 64770 total items
+Table 2: 64388 distinct buckets, 64770 total items
+Table 3: 64456 distinct buckets, 64770 total items
+Table 4: 64392 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=1, r=5 (over 1 runs) ---
+Average Recall:    0.0973
+Average Precision: 1.0000
+Average FPR:       0.0000
+Min Query Time:   3.5775 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   13.63 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=1, r=8 over 1 runs
+==================================================================
+  Index build time: 2255.04 ms
+  Index size: 21.81 MB
+
+--- LSH Index Statistics ---
+Tables (L): 8, Hashes per Table (K): 1
+Table 0: 64400 distinct buckets, 64770 total items
+Table 1: 64379 distinct buckets, 64770 total items
+Table 2: 64427 distinct buckets, 64770 total items
+Table 3: 64401 distinct buckets, 64770 total items
+Table 4: 64425 distinct buckets, 64770 total items
+Table 5: 64416 distinct buckets, 64770 total items
+Table 6: 64433 distinct buckets, 64770 total items
+Table 7: 64379 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=1, r=8 (over 1 runs) ---
+Average Recall:    0.1257
+Average Precision: 1.0000
+Average FPR:       0.0000
+Min Query Time:   5.7199 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   21.81 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=1, r=12 over 1 runs
+==================================================================
+  Index build time: 3361.96 ms
+  Index size: 32.71 MB
+
+--- LSH Index Statistics ---
+Tables (L): 12, Hashes per Table (K): 1
+Table 0: 64366 distinct buckets, 64770 total items
+Table 1: 64378 distinct buckets, 64770 total items
+Table 2: 64413 distinct buckets, 64770 total items
+Table 3: 64384 distinct buckets, 64770 total items
+Table 4: 64394 distinct buckets, 64770 total items
+Table 5: 64374 distinct buckets, 64770 total items
+Table 6: 64379 distinct buckets, 64770 total items
+Table 7: 64399 distinct buckets, 64770 total items
+Table 8: 64392 distinct buckets, 64770 total items
+Table 9: 64346 distinct buckets, 64770 total items
+Table 10: 64403 distinct buckets, 64770 total items
+Table 11: 64428 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=1, r=12 (over 1 runs) ---
+Average Recall:    0.1619
+Average Precision: 1.0000
+Average FPR:       0.0000
+Min Query Time:   8.6225 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   32.71 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=1, r=16 over 1 runs
+==================================================================
+  Index build time: 4450.15 ms
+  Index size: 43.61 MB
+
+--- LSH Index Statistics ---
+Tables (L): 16, Hashes per Table (K): 1
+Table 0: 64401 distinct buckets, 64770 total items
+Table 1: 64429 distinct buckets, 64770 total items
+Table 2: 64426 distinct buckets, 64770 total items
+Table 3: 64382 distinct buckets, 64770 total items
+Table 4: 64428 distinct buckets, 64770 total items
+Table 5: 64392 distinct buckets, 64770 total items
+Table 6: 64402 distinct buckets, 64770 total items
+Table 7: 64383 distinct buckets, 64770 total items
+Table 8: 64370 distinct buckets, 64770 total items
+Table 9: 64394 distinct buckets, 64770 total items
+Table 10: 64384 distinct buckets, 64770 total items
+Table 11: 64379 distinct buckets, 64770 total items
+Table 12: 64416 distinct buckets, 64770 total items
+Table 13: 64404 distinct buckets, 64770 total items
+Table 14: 64384 distinct buckets, 64770 total items
+Table 15: 64413 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=1, r=16 (over 1 runs) ---
+Average Recall:    0.1856
+Average Precision: 1.0000
+Average FPR:       0.0000
+Min Query Time:   11.4888 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   43.61 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=2, r=1 over 1 runs
+==================================================================
+  Index build time: 588.02 ms
+  Index size: 2.74 MB
+
+--- LSH Index Statistics ---
+Tables (L): 1, Hashes per Table (K): 2
+Table 0: 64714 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=2, r=1 (over 1 runs) ---
+Average Recall:    0.0147
+Average Precision: 0.9700
+Average FPR:       0.0000
+Min Query Time:   1.4228 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   2.74 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=2, r=5 over 1 runs
+==================================================================
+  Index build time: 2818.45 ms
+  Index size: 13.68 MB
+
+--- LSH Index Statistics ---
+Tables (L): 5, Hashes per Table (K): 2
+Table 0: 64704 distinct buckets, 64770 total items
+Table 1: 64712 distinct buckets, 64770 total items
+Table 2: 64694 distinct buckets, 64770 total items
+Table 3: 64712 distinct buckets, 64770 total items
+Table 4: 64706 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=2, r=5 (over 1 runs) ---
+Average Recall:    0.0322
+Average Precision: 1.0000
+Average FPR:       0.0000
+Min Query Time:   7.1791 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   13.68 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=2, r=8 over 1 runs
+==================================================================
+  Index build time: 4480.72 ms
+  Index size: 21.88 MB
+
+--- LSH Index Statistics ---
+Tables (L): 8, Hashes per Table (K): 2
+Table 0: 64706 distinct buckets, 64770 total items
+Table 1: 64707 distinct buckets, 64770 total items
+Table 2: 64706 distinct buckets, 64770 total items
+Table 3: 64697 distinct buckets, 64770 total items
+Table 4: 64702 distinct buckets, 64770 total items
+Table 5: 64699 distinct buckets, 64770 total items
+Table 6: 64698 distinct buckets, 64770 total items
+Table 7: 64706 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=2, r=8 (over 1 runs) ---
+Average Recall:    0.0407
+Average Precision: 1.0000
+Average FPR:       0.0000
+Min Query Time:   11.4905 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   21.88 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=2, r=12 over 1 runs
+==================================================================
+  Index build time: 6684.67 ms
+  Index size: 32.82 MB
+
+--- LSH Index Statistics ---
+Tables (L): 12, Hashes per Table (K): 2
+Table 0: 64702 distinct buckets, 64770 total items
+Table 1: 64706 distinct buckets, 64770 total items
+Table 2: 64692 distinct buckets, 64770 total items
+Table 3: 64706 distinct buckets, 64770 total items
+Table 4: 64706 distinct buckets, 64770 total items
+Table 5: 64690 distinct buckets, 64770 total items
+Table 6: 64698 distinct buckets, 64770 total items
+Table 7: 64712 distinct buckets, 64770 total items
+Table 8: 64702 distinct buckets, 64770 total items
+Table 9: 64707 distinct buckets, 64770 total items
+Table 10: 64712 distinct buckets, 64770 total items
+Table 11: 64691 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=2, r=12 (over 1 runs) ---
+Average Recall:    0.0509
+Average Precision: 1.0000
+Average FPR:       0.0000
+Min Query Time:   17.2071 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   32.82 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=3, r=1 over 1 runs
+==================================================================
+  Index build time: 865.70 ms
+  Index size: 2.74 MB
+
+--- LSH Index Statistics ---
+Tables (L): 1, Hashes per Table (K): 3
+Table 0: 64751 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=3, r=1 (over 1 runs) ---
+Average Recall:    0.0118
+Average Precision: 0.9600
+Average FPR:       0.0000
+Min Query Time:   2.1685 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   2.74 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=3, r=5 over 1 runs
+==================================================================
+  Index build time: 4209.39 ms
+  Index size: 13.68 MB
+
+--- LSH Index Statistics ---
+Tables (L): 5, Hashes per Table (K): 3
+Table 0: 64745 distinct buckets, 64770 total items
+Table 1: 64748 distinct buckets, 64770 total items
+Table 2: 64756 distinct buckets, 64770 total items
+Table 3: 64738 distinct buckets, 64770 total items
+Table 4: 64751 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=3, r=5 (over 1 runs) ---
+Average Recall:    0.0191
+Average Precision: 0.9900
+Average FPR:       0.0000
+Min Query Time:   10.7215 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   13.68 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=3, r=8 over 1 runs
+==================================================================
+  Index build time: 6711.72 ms
+  Index size: 21.89 MB
+
+--- LSH Index Statistics ---
+Tables (L): 8, Hashes per Table (K): 3
+Table 0: 64750 distinct buckets, 64770 total items
+Table 1: 64749 distinct buckets, 64770 total items
+Table 2: 64742 distinct buckets, 64770 total items
+Table 3: 64750 distinct buckets, 64770 total items
+Table 4: 64749 distinct buckets, 64770 total items
+Table 5: 64750 distinct buckets, 64770 total items
+Table 6: 64748 distinct buckets, 64770 total items
+Table 7: 64750 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=3, r=8 (over 1 runs) ---
+Average Recall:    0.0236
+Average Precision: 1.0000
+Average FPR:       0.0000
+Min Query Time:   17.1812 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   21.89 MB
+-----------------------------------------------------
+
+==================================================================
+Running experiment for b=3, r=12 over 1 runs
+==================================================================
+  Index build time: 10014.72 ms
+  Index size: 32.84 MB
+
+--- LSH Index Statistics ---
+Tables (L): 12, Hashes per Table (K): 3
+Table 0: 64747 distinct buckets, 64770 total items
+Table 1: 64745 distinct buckets, 64770 total items
+Table 2: 64751 distinct buckets, 64770 total items
+Table 3: 64747 distinct buckets, 64770 total items
+Table 4: 64746 distinct buckets, 64770 total items
+Table 5: 64749 distinct buckets, 64770 total items
+Table 6: 64752 distinct buckets, 64770 total items
+Table 7: 64753 distinct buckets, 64770 total items
+Table 8: 64748 distinct buckets, 64770 total items
+Table 9: 64737 distinct buckets, 64770 total items
+Table 10: 64744 distinct buckets, 64770 total items
+Table 11: 64749 distinct buckets, 64770 total items
+----------------------------
+
+--- Average Metrics for b=3, r=12 (over 1 runs) ---
+Average Recall:    0.0272
+Average Precision: 1.0000
+Average FPR:       0.0000
+Min Query Time:   25.8013 ms  (min over 1 runs, single-threaded)
+Avg Index Size:   32.84 MB
+-----------------------------------------------------
+======================================================
+===== Log end: 2026-08-10 10:30:17 (exit 0) =====

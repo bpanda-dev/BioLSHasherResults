@@ -1,0 +1,4 @@
+manifest.txt=208ec67b1186d3a7
+query_sequences.txt=5aac4abe24d81a8b
+database_sequences.txt=2d89a13caaf0cdae
+ground_truth.txt=90e42749ff0af16f

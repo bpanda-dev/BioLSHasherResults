@@ -1,0 +1,7 @@
+sequence_length=50
+query_count=100
+database_size=64648
+gt_capture_floor=0.6
+ground_truth_similarity=Edit
+mutation_model=0
+mutation_expression=0
